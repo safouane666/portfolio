@@ -1,10 +1,11 @@
 import { motion } from 'framer-motion';
 import { Button, Container, Group, Image, List, Text, ThemeIcon, Title } from '@mantine/core';
 
-import { IconCheck } from '@tabler/icons-react';
+import { IconBrandWhatsapp, IconCheck } from '@tabler/icons-react';
 import { Link } from 'react-router-dom';
 import WebDevHero from './img/WebDevHero.webp';
 import classes from './HeroBullets.module.css';
+import { getWhatsAppUrl } from '@/config/contact';
 import { useLanguage } from '@/i18n/language';
 
 export function HeroBullets() {
@@ -22,6 +23,7 @@ export function HeroBullets() {
       bullet4: 'Full Project Setup',
       bullet4Desc: 'from idea to deployment, I handle development, optimization, and maintenance.',
       cta: "Let's Work Together",
+      whatsapp: 'WhatsApp me',
       projects: 'View Projects',
       heroAlt: 'Recent client websites shown on desktop and mobile',
     },
@@ -37,6 +39,7 @@ export function HeroBullets() {
       bullet4: 'Projet complet',
       bullet4Desc: "de l'idee au lancement, je gere developpement et optimisation.",
       cta: 'Travaillons ensemble',
+      whatsapp: 'Ecrivez-moi sur WhatsApp',
       projects: 'Voir les projets',
       heroAlt: 'Sites clients recents sur ordinateur et mobile',
     },
@@ -52,11 +55,13 @@ export function HeroBullets() {
       bullet4: 'Proyecto completo',
       bullet4Desc: 'de la idea al lanzamiento, me encargo de todo.',
       cta: 'Trabajemos juntos',
+      whatsapp: 'Escribeme por WhatsApp',
       projects: 'Ver proyectos',
       heroAlt: 'Sitios web recientes de clientes en escritorio y movil',
     },
   } as const;
   const t = copy[language];
+  const whatsappUrl = getWhatsAppUrl();
 
   return (
     <Container size="xl">
@@ -111,6 +116,22 @@ export function HeroBullets() {
             >
               {t.cta}
             </Button>
+            {whatsappUrl && (
+              <Button
+                component="a"
+                href={whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                radius="xl"
+                size="md"
+                className={classes.control}
+                color="#25D366"
+                variant="filled"
+                leftSection={<IconBrandWhatsapp size={20} />}
+              >
+                {t.whatsapp}
+              </Button>
+            )}
             <Button 
               variant="outline" 
               radius="xl" 

@@ -5,6 +5,7 @@ import { Outlet, Route, BrowserRouter as Router, Routes, useLocation } from 'rea
 
 import { ContactPage } from './pages/Contact/Contact.Page';
 import Engineering from './pages/Engineering/Engineering';
+import { ChatWidget } from './components/Assistant/ChatWidget';
 import { RecentBlogsSection } from './components/blog/RecentBlogsSection';
 import { Footer } from './components/Footer/Footer';
 import { HeaderMegaMenu } from './components/header/HeaderMegaMenu';
@@ -117,6 +118,7 @@ function AppLayout() {
       </div>
       <RecentBlogsSection />
       <Footer />
+      <ChatWidget />
     </div>
   );
 }
