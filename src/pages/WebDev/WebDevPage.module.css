@@ -66,35 +66,55 @@
   border-color: var(--mantine-color-cyan-6);
 }
 
-.techStackContainer {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--mantine-spacing-xl);
-  justify-content: center;
-  padding: var(--mantine-spacing-xl);
-  background: light-dark(
-    var(--mantine-color-gray-0),
-    var(--mantine-color-dark-8)
-  );
-  border-radius: var(--mantine-radius-lg);
-  border: 1px solid light-dark(var(--mantine-color-gray-2), var(--mantine-color-dark-6));
+.stackGroupCard {
+  height: 100%;
+  background: light-dark(var(--mantine-color-white), var(--mantine-color-dark-7));
+  border: 1px solid light-dark(var(--mantine-color-gray-2), var(--mantine-color-dark-5));
+  transition: border-color 260ms ease, box-shadow 260ms ease;
 }
 
-.techIcon {
-  transition: all 0.3s ease;
-  padding: var(--mantine-spacing-md);
-  border-radius: var(--mantine-radius-md);
-  background: light-dark(
-    var(--mantine-color-white),
-    var(--mantine-color-dark-7)
-  );
-  border: 1px solid light-dark(var(--mantine-color-gray-2), var(--mantine-color-dark-5));
-  
+.stackGroupCard:hover {
+  border-color: light-dark(var(--mantine-color-cyan-4), var(--mantine-color-cyan-7));
+  box-shadow: 0 12px 30px light-dark(rgba(14, 116, 144, 0.1), rgba(34, 211, 238, 0.1));
+}
+
+.stackGroupTitle {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--mantine-color-cyan-6);
+}
+
+.stackBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px 6px 6px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  color: light-dark(var(--mantine-color-gray-8), var(--mantine-color-gray-2));
+  background: light-dark(var(--mantine-color-gray-0), var(--mantine-color-dark-6));
+  border: 1px solid light-dark(var(--mantine-color-gray-2), var(--mantine-color-dark-4));
+  transition: transform 200ms ease, border-color 200ms ease;
+
   @mixin hover {
-    transform: translateY(-5px) scale(1.1);
-    box-shadow: 0 8px 20px rgba(0, 200, 255, 0.2);
+    transform: translateY(-2px);
     border-color: var(--mantine-color-cyan-6);
   }
+}
+
+.stackBadgeIcon {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  flex-shrink: 0;
 }
 
 .ctaSection {

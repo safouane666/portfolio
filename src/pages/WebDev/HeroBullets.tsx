@@ -2,7 +2,7 @@ import { motion } from 'framer-motion';
 import { Button, Container, Group, Image, List, Text, ThemeIcon, Title } from '@mantine/core';
 
 import { IconCheck } from '@tabler/icons-react';
-import WebDevHeroBg from './img/WebDevHeroBg.webp';
+import WebDevHero from './img/WebDevHero.webp';
 import classes from './HeroBullets.module.css';
 import { useLanguage } from '@/i18n/language';
 
@@ -22,6 +22,7 @@ export function HeroBullets() {
       bullet4Desc: 'from idea to deployment, I handle development, optimization, and maintenance.',
       cta: "Let's Work Together",
       projects: 'View Projects',
+      heroAlt: 'Recent client websites shown on desktop and mobile',
     },
     fr: {
       title: 'Je cree des experiences web modernes et evolutives',
@@ -36,6 +37,7 @@ export function HeroBullets() {
       bullet4Desc: "de l'idee au lancement, je gere developpement et optimisation.",
       cta: 'Travaillons ensemble',
       projects: 'Voir les projets',
+      heroAlt: 'Sites clients recents sur ordinateur et mobile',
     },
     es: {
       title: 'Construyo experiencias web modernas y escalables',
@@ -50,6 +52,7 @@ export function HeroBullets() {
       bullet4Desc: 'de la idea al lanzamiento, me encargo de todo.',
       cta: 'Trabajemos juntos',
       projects: 'Ver proyectos',
+      heroAlt: 'Sitios web recientes de clientes en escritorio y movil',
     },
   } as const;
   const t = copy[language];
@@ -121,7 +124,11 @@ export function HeroBullets() {
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.7, delay: 0.2, ease: [0.25, 0.46, 0.45, 0.94] }}
         >
-          <Image src={WebDevHeroBg} className={classes.image} />
+          <Image
+            src={WebDevHero}
+            alt={t.heroAlt}
+            className={classes.image}
+          />
         </motion.div>
       </div>
     </Container>

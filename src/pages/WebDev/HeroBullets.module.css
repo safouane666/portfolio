@@ -70,11 +70,17 @@
 }
 
 .image {
-  width: 420px;
-  height: 420px;
+  width: 500px;
+  height: 500px;
   flex-shrink: 0;
+  object-fit: contain;
   animation: fadeInRight 1s ease-out;
-  filter: drop-shadow(0 20px 40px rgba(0, 200, 255, 0.2));
+  filter: drop-shadow(0 24px 48px rgba(0, 200, 255, 0.12));
+
+  @media (max-width: $mantine-breakpoint-lg) {
+    width: 420px;
+    height: 420px;
+  }
 
   @media (max-width: $mantine-breakpoint-md) {
     display: none;

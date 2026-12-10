@@ -15,23 +15,35 @@ import {
 } from '@mantine/core';
 import {
   IconApi,
+  IconApps,
   IconArrowRight,
   IconBrandGithub,
   IconBrandWhatsapp,
   IconBrain,
+  IconCalendarEvent,
   IconCloudUpload,
   IconServer,
   IconCode,
   IconDeviceDesktop,
+  IconDeviceMobile,
+  IconHammer,
+  IconLanguage,
+  IconLayoutDashboard,
   IconLayoutGrid,
+  IconMapPin,
   IconRobot,
+  IconScale,
   IconSearch,
+  IconShieldCheck,
   IconShoppingBag,
+  IconSparkles,
+  IconToolsKitchen2,
   IconWorldWww,
 } from '@tabler/icons-react';
 
 import BusinessLandingImg from './img/BusinessLanding.webp';
 import CompetitionWebsiteImg from './img/CompetitionWebsite.webp';
+import { CreationVisual, type CreationLayout } from './img/CreationVisual';
 import { HeroBullets } from './HeroBullets';
 import { Link } from 'react-router-dom';
 import OnlineStoreImg from './img/OnlineStore.webp';
@@ -52,7 +64,13 @@ export default function WebDevPage() {
       services: 'My Services',
       servicesDesc: 'Comprehensive web development solutions tailored to your business needs',
       stack: 'Tech Stack',
-      stackDesc: 'Technologies and tools I use to bring your ideas to life',
+      stackDesc: 'The tools behind the projects above, chosen for speed, reliability and easy hand-off.',
+      stackGroups: {
+        frontend: 'Frontend',
+        backend: 'Backend & Data',
+        hosting: 'Hosting & DevOps',
+        cms: 'CMS & Platforms',
+      },
       projects: 'My Projects',
       projectsDesc:
         "Explore some of my recent work and see how I've helped businesses achieve their goals",
@@ -117,7 +135,13 @@ export default function WebDevPage() {
       services: 'Mes Services',
       servicesDesc: 'Des solutions web completes adaptees a vos besoins',
       stack: 'Stack Technique',
-      stackDesc: "Technologies et outils que j'utilise pour vos projets",
+      stackDesc: 'Les outils derriere les projets ci-dessus, choisis pour la vitesse, la fiabilite et une prise en main facile.',
+      stackGroups: {
+        frontend: 'Frontend',
+        backend: 'Backend & donnees',
+        hosting: 'Hebergement & DevOps',
+        cms: 'CMS & plateformes',
+      },
       projects: 'Mes Projets',
       projectsDesc: 'Decouvrez quelques projets recents realises pour mes clients',
       aiTitle: 'Integration IA dans les workflows web app',
@@ -180,7 +204,13 @@ export default function WebDevPage() {
       services: 'Mis Servicios',
       servicesDesc: 'Soluciones web completas adaptadas a tu negocio',
       stack: 'Stack Tecnologico',
-      stackDesc: 'Tecnologias y herramientas que uso para tus ideas',
+      stackDesc: 'Las herramientas detras de los proyectos anteriores, elegidas por velocidad, fiabilidad y facil entrega.',
+      stackGroups: {
+        frontend: 'Frontend',
+        backend: 'Backend y datos',
+        hosting: 'Hosting y DevOps',
+        cms: 'CMS y plataformas',
+      },
       projects: 'Mis Proyectos',
       projectsDesc: 'Explora algunos de mis trabajos recientes',
       aiTitle: 'Integracion de IA en workflows web app',
@@ -242,98 +272,142 @@ export default function WebDevPage() {
     en: [
       {
         title: 'Custom Website Development',
-        desc: 'From modern portfolios to landing pages and full business websites, I build responsive, fast, and SEO-friendly platforms tailored to your goals.',
+        desc: 'From landing pages to full business websites, I build responsive, fast and conversion-focused sites tailored to your goals and brand.',
         icon: <IconDeviceDesktop size={40} color="cyan" />,
       },
       {
         title: 'E-commerce & Online Stores',
-        desc: 'I create elegant and secure online shops using React or website builders like YouCan and WordPress, optimized for sales and easy product management.',
+        desc: 'Secure online shops with Next.js, WordPress or YouCan: product catalog, Stripe or cash-on-delivery checkout, and easy order management.',
         icon: <IconShoppingBag size={40} color="cyan" />,
       },
       {
+        title: 'SEO & Local SEO',
+        desc: 'Technical SEO, schema markup, Google Business Profile, local citations and fast pages, so you rank in Google and Maps for "near me" searches.',
+        icon: <IconMapPin size={40} color="cyan" />,
+      },
+      {
+        title: 'GEO: AI Search Optimization',
+        desc: 'Generative Engine Optimization gets your business cited in ChatGPT, Perplexity and Google AI Overviews with structured data, llms.txt, citations and answer-ready content.',
+        icon: <IconSparkles size={40} color="cyan" />,
+      },
+      {
+        title: 'Hosting & Deployment',
+        desc: 'Fast, secure hosting with your domain, SSL, business email setup and CDN, on Vercel, managed WordPress or your own server. I handle the launch end to end.',
+        icon: <IconCloudUpload size={40} color="cyan" />,
+      },
+      {
+        title: 'Maintenance & Support',
+        desc: 'Updates, backups, uptime monitoring, security patches and content changes on a simple monthly plan, so your site stays fast, safe and current.',
+        icon: <IconShieldCheck size={40} color="cyan" />,
+      },
+      {
+        title: 'Website Builders & CMS',
+        desc: 'Need to edit content yourself? I set up and customize WordPress, Wix or YouCan sites to match your brand and workflow.',
+        icon: <IconLayoutGrid size={40} color="cyan" />,
+      },
+      {
         title: 'API Integration & Automation',
-        desc: 'Seamlessly connect your website with external services, CRMs, or automation tools using REST or GraphQL APIs for smoother business operations.',
+        desc: 'Connect your website to booking tools, CRMs, payment providers and automations through REST or GraphQL APIs.',
         icon: <IconApi size={40} color="cyan" />,
       },
       {
-        title: 'Website Builders & CMS Solutions',
-        desc: 'Need a website without coding? I can set up and customize Wix, WordPress, or YouCan sites to match your brand and workflow perfectly.',
-        icon: <IconLayoutGrid size={40} color="cyan" />,
-      },
-
-      {
-        title: 'Performance & SEO Optimization',
-        desc: 'Make your website lightning-fast, secure, and discoverable with optimized code, analytics setup, and smart SEO techniques.',
+        title: 'Performance & Security',
+        desc: 'Core Web Vitals tuning, image optimization, analytics setup and hardened configurations for a fast, trustworthy site.',
         icon: <IconWorldWww size={40} color="cyan" />,
-      },
-      {
-        title: 'Deployment & Hosting',
-        desc: 'I handle the complete deployment process, setting up hosting on platforms like Vercel, GitHub Pages, or custom servers, configuring domains, SSL certificates, and ensuring your site goes live smoothly.',
-        icon: <IconCloudUpload size={40} color="cyan" />,
       },
     ],
     fr: [
       {
         title: 'Developpement de sites sur mesure',
-        desc: 'Du portfolio moderne au site business complet, je cree des plateformes rapides, responsives et optimisees SEO.',
+        desc: 'De la landing page au site vitrine complet, je cree des sites rapides, responsives et penses pour convertir.',
         icon: <IconDeviceDesktop size={40} color="cyan" />,
       },
       {
         title: 'E-commerce & boutiques en ligne',
-        desc: 'Je cree des boutiques elegantes et securisees avec React, YouCan ou WordPress, optimisees pour les ventes.',
+        desc: 'Boutiques securisees avec Next.js, WordPress ou YouCan: catalogue, paiement Stripe ou a la livraison, gestion des commandes simple.',
         icon: <IconShoppingBag size={40} color="cyan" />,
       },
       {
-        title: 'Integration API & automatisation',
-        desc: "Connexion de votre site a des services externes, CRM et outils d'automatisation via API REST/GraphQL.",
-        icon: <IconApi size={40} color="cyan" />,
+        title: 'SEO & referencement local',
+        desc: 'SEO technique, donnees structurees, fiche Google Business, citations locales et pages rapides pour apparaitre sur Google et Maps.',
+        icon: <IconMapPin size={40} color="cyan" />,
+      },
+      {
+        title: 'GEO: optimisation pour les IA',
+        desc: 'Le Generative Engine Optimization fait citer votre entreprise par ChatGPT, Perplexity et Google AI Overviews: donnees structurees, llms.txt, citations et contenus clairs.',
+        icon: <IconSparkles size={40} color="cyan" />,
+      },
+      {
+        title: 'Hebergement & mise en ligne',
+        desc: 'Hebergement rapide et securise: domaine, SSL, emails pro et CDN, sur Vercel, WordPress gere ou votre serveur. Je gere tout le lancement.',
+        icon: <IconCloudUpload size={40} color="cyan" />,
+      },
+      {
+        title: 'Maintenance & support',
+        desc: 'Mises a jour, sauvegardes, surveillance, correctifs de securite et modifications de contenu avec un forfait mensuel simple.',
+        icon: <IconShieldCheck size={40} color="cyan" />,
       },
       {
         title: 'Solutions CMS & builders',
-        desc: 'Mise en place et personnalisation de Wix, WordPress ou YouCan selon votre marque et votre workflow.',
+        desc: 'Mise en place et personnalisation de WordPress, Wix ou YouCan pour modifier votre contenu vous-meme.',
         icon: <IconLayoutGrid size={40} color="cyan" />,
       },
       {
-        title: 'Performance & SEO',
-        desc: 'Optimisation vitesse, securite, analytics et referencement pour rendre votre site visible et efficace.',
-        icon: <IconWorldWww size={40} color="cyan" />,
+        title: 'Integration API & automatisation',
+        desc: 'Connexion de votre site aux outils de reservation, CRM, paiements et automatisations via API REST/GraphQL.',
+        icon: <IconApi size={40} color="cyan" />,
       },
       {
-        title: 'Deploiement & hebergement',
-        desc: 'Je gere le deploiement complet: hebergement, domaine, SSL et mise en ligne stable.',
-        icon: <IconCloudUpload size={40} color="cyan" />,
+        title: 'Performance & securite',
+        desc: 'Optimisation Core Web Vitals, images, analytics et configuration securisee pour un site rapide et fiable.',
+        icon: <IconWorldWww size={40} color="cyan" />,
       },
     ],
     es: [
       {
         title: 'Desarrollo web a medida',
-        desc: 'Desde portafolios modernos hasta sitios de negocio completos, creo plataformas rapidas, responsivas y optimizadas para SEO.',
+        desc: 'Desde landing pages hasta sitios de negocio completos, creo webs rapidas, responsivas y orientadas a convertir.',
         icon: <IconDeviceDesktop size={40} color="cyan" />,
       },
       {
         title: 'E-commerce y tiendas online',
-        desc: 'Creo tiendas elegantes y seguras con React, YouCan o WordPress, optimizadas para vender.',
+        desc: 'Tiendas seguras con Next.js, WordPress o YouCan: catalogo, pago con Stripe o contra entrega y gestion de pedidos sencilla.',
         icon: <IconShoppingBag size={40} color="cyan" />,
       },
       {
-        title: 'Integracion API y automatizacion',
-        desc: 'Conecto tu web con servicios externos, CRM y herramientas de automatizacion mediante APIs REST o GraphQL.',
-        icon: <IconApi size={40} color="cyan" />,
+        title: 'SEO y SEO local',
+        desc: 'SEO tecnico, datos estructurados, perfil de Google Business, citas locales y paginas rapidas para aparecer en Google y Maps.',
+        icon: <IconMapPin size={40} color="cyan" />,
+      },
+      {
+        title: 'GEO: optimizacion para IA',
+        desc: 'La Generative Engine Optimization hace que ChatGPT, Perplexity y Google AI Overviews citen tu negocio: datos estructurados, llms.txt, citas y contenido claro.',
+        icon: <IconSparkles size={40} color="cyan" />,
+      },
+      {
+        title: 'Hosting y despliegue',
+        desc: 'Hosting rapido y seguro: dominio, SSL, correo profesional y CDN, en Vercel, WordPress gestionado o tu servidor. Me encargo del lanzamiento.',
+        icon: <IconCloudUpload size={40} color="cyan" />,
+      },
+      {
+        title: 'Mantenimiento y soporte',
+        desc: 'Actualizaciones, copias de seguridad, monitoreo, parches de seguridad y cambios de contenido con un plan mensual simple.',
+        icon: <IconShieldCheck size={40} color="cyan" />,
       },
       {
         title: 'Constructores web y CMS',
-        desc: 'Configuro y personalizo Wix, WordPress o YouCan para que se adapten a tu marca.',
+        desc: 'Configuro y personalizo WordPress, Wix o YouCan para que puedas editar tu contenido.',
         icon: <IconLayoutGrid size={40} color="cyan" />,
       },
       {
-        title: 'Rendimiento y SEO',
-        desc: 'Optimizo velocidad, seguridad, analitica y SEO para mejorar visibilidad y conversion.',
-        icon: <IconWorldWww size={40} color="cyan" />,
+        title: 'Integracion API y automatizacion',
+        desc: 'Conecto tu web con herramientas de reservas, CRM, pagos y automatizaciones mediante APIs REST o GraphQL.',
+        icon: <IconApi size={40} color="cyan" />,
       },
       {
-        title: 'Despliegue y hosting',
-        desc: 'Me encargo del despliegue completo: hosting, dominio, SSL y lanzamiento estable.',
-        icon: <IconCloudUpload size={40} color="cyan" />,
+        title: 'Rendimiento y seguridad',
+        desc: 'Optimizacion de Core Web Vitals, imagenes, analitica y configuracion segura para una web rapida y confiable.',
+        icon: <IconWorldWww size={40} color="cyan" />,
       },
     ],
   } as const;
@@ -367,149 +441,335 @@ export default function WebDevPage() {
     },
   ];
 
-  const stack = [
+  const si = (slug: string) => `https://cdn.simpleicons.org/${slug}`;
+  const stackGroups = [
     {
-      name: 'React',
-      src: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg',
+      key: 'frontend',
+      items: [
+        { name: 'React', src: si('react') },
+        { name: 'Next.js', src: si('nextdotjs') },
+        { name: 'TypeScript', src: si('typescript') },
+        { name: 'Angular', src: si('angular') },
+        { name: 'Vite', src: si('vite') },
+        { name: 'Mantine', src: si('mantine') },
+        { name: 'Tailwind CSS', src: si('tailwindcss') },
+      ],
     },
     {
-      name: 'Angular',
-      src: 'https://cdn-icons-png.flaticon.com/128/15484/15484402.png',
+      key: 'backend',
+      items: [
+        { name: 'Node.js', src: si('nodedotjs') },
+        { name: 'Express', src: si('express') },
+        { name: 'FastAPI', src: si('fastapi') },
+        { name: 'PostgreSQL', src: si('postgresql') },
+        { name: 'MongoDB', src: si('mongodb') },
+        { name: 'Stripe', src: si('stripe') },
+      ],
     },
     {
-      name: 'Next.js',
-      src: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg',
+      key: 'hosting',
+      items: [
+        { name: 'Docker', src: si('docker') },
+        { name: 'Nginx', src: si('nginx') },
+        { name: 'Vercel', src: si('vercel') },
+        { name: 'Railway', src: si('railway') },
+        { name: 'GitHub Actions', src: si('githubactions') },
+        { name: 'Git', src: si('git') },
+      ],
     },
     {
-      name: 'TypeScript',
-      src: 'https://cdn-icons-png.flaticon.com/128/5968/5968381.png',
+      key: 'cms',
+      items: [
+        { name: 'WordPress', src: si('wordpress') },
+        { name: 'Elementor', src: si('elementor') },
+        { name: 'Hostinger', src: si('hostinger') },
+        { name: 'Wix', src: si('wix') },
+        { name: 'YouCan', src: null },
+      ],
     },
-    {
-      name: 'Node.js',
-      src: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg',
-    },
-    {
-      name: 'FastAPI',
-      src: 'https://cdn.worldvectorlogo.com/logos/fastapi.svg',
-    },
-    {
-      name: 'JavaScript',
-      src: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg',
-    },
-    {
-      name: 'MongoDB',
-      src: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg',
-    },
-    {
-      name: 'Vercel',
-      src: 'https://static.wikia.nocookie.net/logopedia/images/a/a7/Vercel_favicon.svg',
-    },
+  ] as const;
 
-    {
-      name: 'Docker',
-      src: 'https://cdn-icons-png.flaticon.com/128/919/919853.png',
-    },
-    {
-      name: 'AWS',
-      src: 'https://logos-world.net/wp-content/uploads/2021/08/Amazon-Web-Services-AWS-Logo.png',
-    },
-    {
-      name: 'Railway',
-      src: 'https://railway.com/brand/logo-light.png',
-    },
-    {
-      name: 'Postgres',
-      src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Postgresql_elephant.svg/960px-Postgresql_elephant.svg.png',
-    },
-    { name: 'Git', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg' },
-    {
-      name: 'WordPress',
-      src: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-plain.svg',
-    },
-    { name: 'Wix', src: 'https://cdn-icons-png.flaticon.com/128/5968/5968753.png' },
-    {
-      name: 'YouCan',
-      src: 'https://static-portal.youcan.shop/images/brand_images/Logo-YouCan-4.png',
-    },
-    { name: 'API Integration', src: 'https://cdn-icons-png.flaticon.com/512/2165/2165004.png' },
+  // Media is shared across languages; text below is matched by index.
+  const creationMedia: Array<
+    | { kind: 'image'; src: string }
+    | {
+        kind: 'visual';
+        icon: typeof IconCode;
+        layout: CreationLayout;
+        accent: 'mint' | 'peach' | 'lavender';
+      }
+  > = [
+    { kind: 'visual', icon: IconToolsKitchen2, layout: 'grid', accent: 'peach' },
+    { kind: 'visual', icon: IconCalendarEvent, layout: 'hero', accent: 'lavender' },
+    { kind: 'visual', icon: IconHammer, layout: 'hero', accent: 'mint' },
+    { kind: 'visual', icon: IconScale, layout: 'hero', accent: 'lavender' },
+    { kind: 'image', src: OnlineStoreImg },
+    { kind: 'image', src: BusinessLandingImg },
+    { kind: 'visual', icon: IconLanguage, layout: 'hero', accent: 'mint' },
+    { kind: 'image', src: PortfolioImg },
+    { kind: 'visual', icon: IconLayoutDashboard, layout: 'dashboard', accent: 'mint' },
+    { kind: 'visual', icon: IconApps, layout: 'grid', accent: 'lavender' },
+    { kind: 'visual', icon: IconDeviceMobile, layout: 'phone', accent: 'mint' },
+    { kind: 'image', src: CompetitionWebsiteImg },
   ];
+
   const creationsByLanguage = {
     en: [
       {
-        title: 'Portfolio Websites',
-        image: PortfolioImg,
+        title: 'Restaurant & Café Websites',
         description:
-          'Elegant and fast-loading portfolio websites to showcase your work, skills, and personal brand — designed for freelancers, creatives, and professionals.',
+          'Appetizing sites with digital menus, online ordering, table reservations, opening hours and Google Maps, so hungry visitors become customers.',
+        label: 'Order online',
+        chips: ['Menu', 'Specials', 'Reserve'],
+      },
+      {
+        title: 'Booking Sites for Salons, Barbers & Clinics',
+        description:
+          'Online appointment booking with services, staff, prices and reminders, so clients can book 24/7 without calling.',
+        label: 'Book now',
+        chips: ['Mon 10:00', 'Tue 14:30', 'Wed 09:15'],
+      },
+      {
+        title: 'Trades & Home-Service Sites',
+        description:
+          'Lead-generation sites for plumbers, electricians, roofers and HVAC pros, with quote forms, click-to-call and local "near me" SEO.',
+        label: 'Get a free quote',
+        chips: ['Plumbing', 'Roofing', 'HVAC'],
+      },
+      {
+        title: 'Law Firm & Professional Sites',
+        description:
+          'High-trust websites for lawyers, accountants and consultants: practice areas, case results, reviews and intake forms that qualify leads.',
+        label: 'Free consultation',
+        chips: ['Practice areas', 'Results', 'Reviews'],
       },
       {
         title: 'Online Stores',
-        image: OnlineStoreImg,
         description:
           'Fully functional and visually appealing e-commerce websites with secure checkout, product management, and responsive design for all devices.',
+        label: '',
+        chips: [],
       },
       {
         title: 'Business Landing Pages',
-        image: BusinessLandingImg,
         description:
           'Clean, conversion-optimized landing pages to promote your business, product, or service with clear messaging and call-to-action elements.',
+        label: '',
+        chips: [],
+      },
+      {
+        title: 'Multilingual Websites',
+        description:
+          'One site in English, French, Spanish or Arabic (RTL), with proper hreflang and localized SEO so each audience finds you in its own language.',
+        label: 'EN · FR · ES',
+        chips: ['hreflang', 'RTL ready', 'Local SEO'],
+      },
+      {
+        title: 'Portfolio Websites',
+        description:
+          'Elegant and fast-loading portfolio websites to showcase your work, skills, and personal brand — designed for freelancers, creatives, and professionals.',
+        label: '',
+        chips: [],
+      },
+      {
+        title: 'Web Apps & Dashboards',
+        description:
+          'Custom admin panels, client portals and internal tools with authentication, roles, charts and real-time data.',
+        label: '',
+        chips: ['Leads 128', 'Sales +12%', 'Tasks 9'],
+      },
+      {
+        title: 'SaaS Frontends',
+        description:
+          'Marketing site, pricing, sign-up and the app itself: polished, fast SaaS interfaces built with React, Next.js and TypeScript.',
+        label: 'Start free trial',
+        chips: ['Starter', 'Pro', 'Team'],
+      },
+      {
+        title: 'PWAs & Mobile-Friendly Apps',
+        description:
+          'Installable progressive web apps that feel native on phones: add to home screen, offline support and app-like navigation.',
+        label: 'Install app',
+        chips: ['Works offline', 'Home screen', 'Push alerts'],
       },
       {
         title: 'Competition Websites',
-        image: CompetitionWebsiteImg,
         description:
           'Interactive competition or giveaway websites with dynamic forms, leaderboards, and automated submissions — perfect for marketing campaigns.',
+        label: '',
+        chips: [],
       },
     ],
     fr: [
       {
-        title: 'Sites Portfolio',
-        image: PortfolioImg,
+        title: 'Sites pour restaurants & cafes',
         description:
-          'Sites portfolio elegants et rapides pour mettre en valeur vos projets, competences et votre image professionnelle.',
+          'Sites appetissants avec menu digital, commande en ligne, reservation de table, horaires et Google Maps pour transformer les visiteurs en clients.',
+        label: 'Commander',
+        chips: ['Menu', 'Suggestions', 'Reserver'],
+      },
+      {
+        title: 'Reservation pour salons, barbiers & cliniques',
+        description:
+          'Prise de rendez-vous en ligne avec prestations, equipe, tarifs et rappels: vos clients reservent 24h/24 sans appeler.',
+        label: 'Reserver',
+        chips: ['Lun 10:00', 'Mar 14:30', 'Mer 09:15'],
+      },
+      {
+        title: 'Sites pour artisans & services a domicile',
+        description:
+          'Sites generateurs de leads pour plombiers, electriciens, couvreurs et chauffagistes: devis en ligne, appel en un clic et SEO local.',
+        label: 'Devis gratuit',
+        chips: ['Plomberie', 'Toiture', 'Chauffage'],
+      },
+      {
+        title: "Sites pour cabinets d'avocats & professions liberales",
+        description:
+          'Sites de confiance pour avocats, comptables et consultants: domaines d expertise, resultats, avis clients et formulaires de qualification.',
+        label: 'Consultation gratuite',
+        chips: ['Expertises', 'Resultats', 'Avis'],
       },
       {
         title: 'Boutiques en ligne',
-        image: OnlineStoreImg,
         description:
           'E-commerce complet avec paiement securise, gestion produits et experience responsive.',
+        label: '',
+        chips: [],
       },
       {
         title: 'Landing pages business',
-        image: BusinessLandingImg,
         description:
           'Landing pages claires et optimisees conversion pour promouvoir votre activite avec des CTA efficaces.',
+        label: '',
+        chips: [],
+      },
+      {
+        title: 'Sites multilingues',
+        description:
+          'Un seul site en francais, anglais, espagnol ou arabe (RTL), avec hreflang et SEO localise pour chaque audience.',
+        label: 'FR · EN · ES',
+        chips: ['hreflang', 'RTL', 'SEO local'],
+      },
+      {
+        title: 'Sites Portfolio',
+        description:
+          'Sites portfolio elegants et rapides pour mettre en valeur vos projets, competences et votre image professionnelle.',
+        label: '',
+        chips: [],
+      },
+      {
+        title: 'Web apps & tableaux de bord',
+        description:
+          'Back-offices, portails clients et outils internes sur mesure avec authentification, roles, graphiques et donnees en temps reel.',
+        label: '',
+        chips: ['Leads 128', 'Ventes +12%', 'Taches 9'],
+      },
+      {
+        title: 'Frontends SaaS',
+        description:
+          'Site vitrine, tarifs, inscription et application: des interfaces SaaS rapides et soignees en React, Next.js et TypeScript.',
+        label: 'Essai gratuit',
+        chips: ['Starter', 'Pro', 'Team'],
+      },
+      {
+        title: 'PWA & apps mobile-friendly',
+        description:
+          'Applications web installables qui se comportent comme des apps natives: ecran d accueil, mode hors ligne et navigation fluide.',
+        label: "Installer l'app",
+        chips: ['Hors ligne', 'Ecran d accueil', 'Notifications'],
       },
       {
         title: 'Sites de concours',
-        image: CompetitionWebsiteImg,
         description:
           'Sites interactifs de concours avec formulaires dynamiques, classements et soumissions automatisees.',
+        label: '',
+        chips: [],
       },
     ],
     es: [
       {
-        title: 'Sitios de Portfolio',
-        image: PortfolioImg,
+        title: 'Sitios para restaurantes y cafeterias',
         description:
-          'Sitios portfolio elegantes y rapidos para mostrar tu trabajo, habilidades y marca personal.',
+          'Sitios con menu digital, pedidos online, reservas, horarios y Google Maps para convertir visitas en clientes.',
+        label: 'Pedir online',
+        chips: ['Menu', 'Especiales', 'Reservar'],
+      },
+      {
+        title: 'Reservas para salones, barberias y clinicas',
+        description:
+          'Citas online con servicios, equipo, precios y recordatorios: tus clientes reservan 24/7 sin llamar.',
+        label: 'Reservar',
+        chips: ['Lun 10:00', 'Mar 14:30', 'Mie 09:15'],
+      },
+      {
+        title: 'Sitios para oficios y servicios a domicilio',
+        description:
+          'Sitios de captacion para fontaneros, electricistas, techadores y climatizacion: presupuestos, llamada directa y SEO local.',
+        label: 'Presupuesto gratis',
+        chips: ['Fontaneria', 'Tejados', 'Climatizacion'],
+      },
+      {
+        title: 'Sitios para abogados y profesionales',
+        description:
+          'Sitios de confianza para abogados, contables y consultores: areas de practica, resultados, resenas y formularios de captacion.',
+        label: 'Consulta gratis',
+        chips: ['Areas', 'Resultados', 'Resenas'],
       },
       {
         title: 'Tiendas online',
-        image: OnlineStoreImg,
         description:
           'E-commerce completo y atractivo con pago seguro, gestion de productos y diseno responsive.',
+        label: '',
+        chips: [],
       },
       {
         title: 'Landing pages de negocio',
-        image: BusinessLandingImg,
         description:
           'Landing pages limpias y optimizadas para conversion, con mensajes claros y CTA efectivos.',
+        label: '',
+        chips: [],
+      },
+      {
+        title: 'Sitios multilingues',
+        description:
+          'Un solo sitio en espanol, ingles, frances o arabe (RTL), con hreflang y SEO localizado para cada audiencia.',
+        label: 'ES · EN · FR',
+        chips: ['hreflang', 'RTL', 'SEO local'],
+      },
+      {
+        title: 'Sitios de Portfolio',
+        description:
+          'Sitios portfolio elegantes y rapidos para mostrar tu trabajo, habilidades y marca personal.',
+        label: '',
+        chips: [],
+      },
+      {
+        title: 'Web apps y dashboards',
+        description:
+          'Paneles de administracion, portales de clientes y herramientas internas con autenticacion, roles, graficos y datos en tiempo real.',
+        label: '',
+        chips: ['Leads 128', 'Ventas +12%', 'Tareas 9'],
+      },
+      {
+        title: 'Frontends SaaS',
+        description:
+          'Sitio de marketing, precios, registro y la app: interfaces SaaS rapidas y cuidadas con React, Next.js y TypeScript.',
+        label: 'Prueba gratis',
+        chips: ['Starter', 'Pro', 'Team'],
+      },
+      {
+        title: 'PWA y apps mobile-friendly',
+        description:
+          'Apps web instalables que se sienten nativas en el movil: pantalla de inicio, modo offline y navegacion fluida.',
+        label: 'Instalar app',
+        chips: ['Offline', 'Pantalla inicio', 'Alertas'],
       },
       {
         title: 'Sitios para concursos',
-        image: CompetitionWebsiteImg,
         description:
           'Sitios interactivos para sorteos o concursos con formularios dinamicos y envios automatizados.',
+        label: '',
+        chips: [],
       },
     ],
   } as const;
@@ -547,7 +807,21 @@ export default function WebDevPage() {
             >
               <Card shadow="md" radius="lg" className={classes.card} withBorder>
                 <Card.Section>
-                  <Image src={project.image} alt={project.title} height={200} fit="cover" />
+                  {(() => {
+                    const media = creationMedia[index];
+                    if (media.kind === 'image') {
+                      return <Image src={media.src} alt={project.title} height={200} fit="cover" />;
+                    }
+                    return (
+                      <CreationVisual
+                        icon={media.icon}
+                        layout={media.layout}
+                        accent={media.accent}
+                        label={project.label}
+                        chips={[...project.chips]}
+                      />
+                    );
+                  })()}
                 </Card.Section>
 
                 <Stack gap="xs" p="md">
@@ -606,7 +880,7 @@ export default function WebDevPage() {
                     <Text fw={700} size="lg" ta="center">
                       {s.title}
                     </Text>
-                    <Text size="sm" c="dimmed" ta="center" lineClamp={4}>
+                    <Text size="sm" c="dimmed" ta="center" lineClamp={5}>
                       {s.desc}
                     </Text>
                   </Stack>
@@ -615,54 +889,6 @@ export default function WebDevPage() {
             </Grid.Col>
           ))}
         </Grid>
-      </section>
-
-      <Container size="xl">
-        <div className={classes.accentLine} />
-      </Container>
-
-      {/* TECH STACK */}
-      <section className={classes.sectionContainer}>
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: '-60px' }}
-          transition={{ duration: 0.6 }}
-        >
-          <Title className={classes.sectionTitle}>{t.stack}</Title>
-          <Text className={classes.sectionDescription} c="dimmed" mb="xl">
-            {t.stackDesc}
-          </Text>
-        </motion.div>
-
-        <motion.div
-          className={classes.techStackContainer}
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, margin: '-40px' }}
-          variants={{
-            visible: {
-              transition: { staggerChildren: 0.05, delayChildren: 0.2 },
-            },
-            hidden: {},
-          }}
-        >
-          {stack.map((tech, i) => (
-            <motion.div
-              key={i}
-              variants={{
-                hidden: { opacity: 0, scale: 0.8 },
-                visible: { opacity: 1, scale: 1, transition: { duration: 0.4 } },
-              }}
-            >
-              <Tooltip label={tech.name} withArrow transitionProps={{ duration: 200 }}>
-                <div className={classes.techIcon}>
-                  <Image src={tech.src} w={48} h={48} fit="contain" alt={tech.name} />
-                </div>
-              </Tooltip>
-            </motion.div>
-          ))}
-        </motion.div>
       </section>
 
       <Container size="xl">
@@ -907,6 +1133,51 @@ export default function WebDevPage() {
           {t.cta}
         </Button>
       </motion.div>
+
+      {/* TECH STACK */}
+      <section className={classes.sectionContainer}>
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: '-60px' }}
+          transition={{ duration: 0.6 }}
+        >
+          <Title className={classes.sectionTitle}>{t.stack}</Title>
+          <Text className={classes.sectionDescription} c="dimmed" mb="xl">
+            {t.stackDesc}
+          </Text>
+        </motion.div>
+
+        <SimpleGrid cols={{ base: 1, sm: 2 }} spacing="lg" mt="xl">
+          {stackGroups.map((group, gi) => (
+            <motion.div
+              key={group.key}
+              initial={{ opacity: 0, y: 24 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: '-40px' }}
+              transition={{ duration: 0.5, delay: gi * 0.08 }}
+            >
+              <Card radius="lg" p="lg" withBorder className={classes.stackGroupCard}>
+                <Text className={classes.stackGroupTitle}>{t.stackGroups[group.key]}</Text>
+                <Group gap="sm" mt="md">
+                  {group.items.map((tech) => (
+                    <div key={tech.name} className={classes.stackBadge}>
+                      <span className={classes.stackBadgeIcon}>
+                        {tech.src ? (
+                          <Image src={tech.src} alt="" w={18} h={18} fit="contain" />
+                        ) : (
+                          <IconShoppingBag size={18} color="#6b4ce6" />
+                        )}
+                      </span>
+                      <span>{tech.name}</span>
+                    </div>
+                  ))}
+                </Group>
+              </Card>
+            </motion.div>
+          ))}
+        </SimpleGrid>
+      </section>
     </Container>
   );
 }

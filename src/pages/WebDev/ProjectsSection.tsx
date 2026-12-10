@@ -15,325 +15,228 @@ import {
   Tooltip,
 } from '@mantine/core';
 
-import ambratoScreenShot from './img/AmbratoScreenShot.webp';
-import ambratoThumb from './img/AmbratoThumb.webp';
-import couscousGrilladeScreenShot from './img/CouscousGrilladeScreenShot.webp';
-import couscousGrilladeThumb from './img/CouscousGrilladeThumb.webp';
 import gastleylawScreenShot from './img/GastleyLawScreenShot.webp';
 import gastleylawThumb from './img/GastleyLaw.webp';
 import joyaThumb from './img/joyaThumb.webp';
 import joyaScreenShot from './img/joyaScreenShot.webp';
+import pennyScreenShot from './img/PennyScreenShot.webp';
+import pennyThumb from './img/PennyThumb.webp';
+import phronexusScreenShot from './img/PhronexusScreenShot.webp';
+import phronexusThumb from './img/PhronexusThumb.webp';
 import tmata3Thumb from './img/tmata3thumb.webp';
 import tmata3ScreenShot from './img/tmata3screenshot.webp';
 import { useState } from 'react';
 import { useLanguage } from '@/i18n/language';
 
-// Example icons for tech stack (replace with your logos)
+const si = (slug: string) => `https://cdn.simpleicons.org/${slug}`;
+const techIconStyle = { border: '1px solid rgba(148, 163, 184, 0.3)' };
 
 const projects = [
   {
-    id: 4,
-    title: 'Joya Energy Solar Solutions Landing Page',
-    shortDescription: `The Joya Energy project delivered a high-conversion, professional landing page designed to streamline solar energy adoption for homeowners through interactive energy simulators and multi-functional calculators. My work focused on Design by utilizing a clean, trust-focused visual identity that highlights cost savings and environmental benefits; Development by creating a fast-loading experience featuring custom-coded calculators for ROI and energy savings; and Value by providing a scalable digital asset optimized for paid advertising and high-quality lead generation.`,
-    image: joyaThumb, // PLACEHOLDER: Replace with your thumbnail import
-    websiteUrl: 'https://joya-energy.com/',
-    screenshot: joyaScreenShot, // PLACEHOLDER: Replace with your full-page screenshot import
-    techStack: [
-      {
-        name: 'Node.js',
-        src: 'https://cdn-icons-png.flaticon.com/128/5968/5968322.png',
-      },
-      {
-        name: 'Anfgular',
-        src: 'https://cdn-icons-png.flaticon.com/128/15484/15484402.png',
-      },
-      {
-        name: 'TypeScript',
-        src: 'https://cdn-icons-png.flaticon.com/128/5968/5968381.png',
-      },
-      {
-        name: 'MongoDB',
-        src: 'https://images.seeklogo.com/logo-png/48/2/mongodb-logo-png_seeklogo-481256.png',
-      },
-      {
-        name: 'Express.js',
-        src: 'https://cdn-icons-png.flaticon.com/128/5968/5968322.png',
-      },
-      {
-        name: 'REST API',
-        src: 'https://cdn-icons-png.flaticon.com/128/4166/4166099.png',
-      },
-
-      {
-        name: 'GitHub',
-        src: 'https://cdn-icons-png.flaticon.com/128/3291/3291695.png',
-      },
-      {
-        name: 'Vercel',
-        src: 'https://static.wikia.nocookie.net/logopedia/images/a/a7/Vercel_favicon.svg',
-      },
-
-      {
-        name: 'Docker',
-        src: 'https://cdn-icons-png.flaticon.com/128/919/919853.png',
-      },
-
-      {
-        name: 'Railway',
-        src: 'https://railway.com/brand/logo-light.png',
-      },
-    ],
-    fullDescription: `The Joya Energy landing page was developed as a specialized lead generation tool for the renewable energy market, featuring interactive simulations to educate users on the financial impact of transitioning to solar power.
-
-## Content Overview and Page Structure
-The layout is designed to move visitors through an educational funnel using data-driven tools and clear information hierarchy.
-
-- Hero Section: Immediate focus on 40 percent energy savings with a direct entry point to the energy audit simulators.
-- Interactive Simulators: Multiple tools allowing users to input their current bill data to visualize potential savings and system size requirements.
-- ROI & Financial Calculators: Dedicated modules that calculate the long-term return on investment and government subsidy eligibility in real-time.
-- Environmental Impact Tracker: A visual simulator that translates energy savings into CO2 reduction and trees planted, appealing to eco-conscious consumers.
-- Lead Capture Form: A multi-step form that utilizes data from the simulators to provide the client with pre-qualified, data-rich leads.
-
-## ✨ Design & User Experience (UI/UX)
-The design prioritizes clarity and interactive engagement to build immediate credibility in the technical energy market.
-
-- Trust-Oriented Palette: A crisp combination of white, sky blue, and eco-green is used to evoke feelings of reliability and sustainability.
-- Data Visualization: Complex energy data is presented through easy-to-read charts and dynamic counters within the calculation tools.
-- Responsive Interaction: All calculators and simulators are engineered to be fully responsive, ensuring a smooth interactive experience on both mobile and desktop.
-
-## 💻 Development & Technical Execution
-The development phase focused on the mathematical accuracy and performance of the integrated calculation engines.
-
-- Custom Simulator Logic: Built complex front-end calculation engines using JavaScript to process user inputs for savings, ROI, and environmental impact without page reloads.
-- Performance Tuning: Optimized the interactive scripts to ensure that the inclusion of multiple simulators did not negatively impact page load speeds or Core Web Vitals.
-- Form Logic Integration: Developed custom lead capture forms that carry over user data from the simulators, providing the sales team with a complete profile of the prospect's needs.
-
-## 💰 Strategic Value for the Client
-This landing page serves as an automated sales assistant, qualifying leads through interactive engagement.
-
-- Increased User Retention: The presence of multiple calculators keeps users on the site longer, significantly increasing the likelihood of conversion.
-- Pre-Qualified Leads: Because prospects must interact with the savings simulators, the leads generated are higher quality and contain more actionable data than standard contact forms.
-- Reduced Sales Cycle: By providing users with ROI and savings data upfront, the website handles the initial education phase, allowing the sales team to focus on closing cases.`,
-    clientPrompt: `The client, a provider of residential solar energy solutions, needed a high-performance landing page to drive lead generation; the primary requirements were to integrate multiple interactive calculators and simulators to visualize 40 percent bill reductions and ROI, create a professional user journey that demystifies solar financing, and implement a robust lead capture system that utilizes simulator data to provide the sales team with highly qualified prospects.`,
-  },
-  {
     id: 1,
     title: 'Gastley Law Website',
-    shortDescription: `project was a full-stack portfolio delivery that transformed a specialized law firm's presence into a high-conversion, authoritative digital platform. My work involved creating a premium, high-trust UI/UX with polished micro-animations, developing a robust, performance-optimized site featuring a custom, dynamic Diminished Value Calculator for immediate lead capture, and implementing foundational Technical SEO and site architecture to ensure long-term, sustainable organic growth and maximize the client's return on investment.`,
+    shortDescription: `A high-trust lead generation website for a Georgia law firm focused on diminished value and property damage claims. It pairs a premium, authority-first design with a custom Diminished Value Calculator, a free case-evaluation funnel, published monthly case-result reports and a blog, all on a technical SEO and AI-search (GEO) foundation that includes schema markup and an llms.txt file.`,
     image: gastleylawThumb,
     websiteUrl: 'https://gastleylaw.com/',
     screenshot: gastleylawScreenShot,
     techStack: [
-      {
-        name: 'WordPress',
-        src: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-plain.svg',
-      },
-      {
-        name: 'Elementor',
-        src: 'https://cdn-icons-png.flaticon.com/128/5968/5968699.png',
-      },
-      {
-        name: 'Hostinger',
-        src: 'https://getdeploying.com/static/img/logos/hostinger.30aa448b7a04.png',
-      },
-      {
-        name: 'Google Analytics',
-        src: 'https://cdn-icons-png.flaticon.com/128/732/732204.png',
-      },
-      {
-        name: 'Mailchimp',
-        src: 'https://cdn-icons-png.flaticon.com/128/5968/5968899.png',
-      },
+      { name: 'WordPress', src: si('wordpress') },
+      { name: 'Elementor', src: si('elementor') },
+      { name: 'Hostinger', src: si('hostinger') },
+      { name: 'Google Apps Script', src: si('googleappsscript') },
+      { name: 'Google Analytics', src: si('googleanalytics') },
+      { name: 'Mailchimp', src: si('mailchimp') },
     ],
-    fullDescription: `The Gastley Law website was a complete full-stack delivery, transforming a specialized legal firm's presence into a high-conversion, authoritative digital platform. This project was built to establish immediate user trust and achieve long-term client acquisition through strategic SEO and interactive design.
+    fullDescription: `The Gastley Law website is the firm's primary client acquisition channel: a fast, authoritative platform that turns Georgia drivers with a low insurance offer into qualified case evaluations.
+
+## Content Overview and Page Structure
+- Hero & Case Evaluation: A clear promise ("We help Georgia drivers increase insurance offers"), click-to-call and a free case-evaluation form above the fold.
+- Diminished Value Calculator: A custom estimator, reachable from a sticky call-to-action on every page, that captures leads with real claim data.
+- Proof in Numbers: Live trust metrics (40+ claims resolved per month, $3M+ recovered in 12 months, 5/5 Google rating) and a "No win, no fee" guarantee.
+- Case Results & Monthly Reports: A track record of settlements plus monthly reports on claims, recoveries and lawsuits filed.
+- Services, Team, Reviews & Blog: Dedicated pages for diminished value, property damage and insurance disputes, client testimonials and educational articles.
 
 ## Design & User Experience (UI/UX)
-The design strategy centered on establishing authority and trust, essential for the legal sector. The site features a clean, professional aesthetic with a focused color palette and typography that reinforces reliability.
-
-- High-Trust Layout: Placement of Google Review badges and embedded video testimonials to build instant credibility.
-- Conversion-Focused Hierarchy: Designed to guide users directly to key conversion actions such as the Diminished Value Calculator and Case Evaluation forms.
-- Micro-Interactions: Subtle scroll and hover effects enhance engagement without visual clutter.
+- Authority-First Visual Identity: Navy and gold palette, serif headlines and claim-file imagery that signal a serious, specialized practice.
+- Conversion-Focused Hierarchy: Every section leads to the calculator or the case-evaluation form, with a persistent mobile call-to-action.
+- Social Proof Everywhere: Google reviews, named testimonials and verifiable results placed next to each decision point.
 
 ## Development & Technical Execution
-Handled full front-end and back-end development to ensure performance, scalability, and robustness.
-
-- Dynamic Calculator: Built a complex, real-time estimator in React/JavaScript integrated securely into the CRM.
-- Optimized Animations: Implemented interactive animations while maintaining top scores on Google Core Web Vitals.
-- Technical SEO Foundation: Mobile-first, schema-marked, and optimized for strong organic ranking.
+- Custom Calculator & Intake: Real-time estimator and intake forms whose submissions flow into the firm's referral intake sheet through Google Apps Script automations.
+- Technical SEO & GEO: Mobile-first templates, schema markup, clean site architecture, a regularly updated blog and an llms.txt file so search engines and AI assistants can understand and cite the firm.
+- Performance: Optimized media and caching on LiteSpeed hosting for strong Core Web Vitals.
 
 ## Strategic Value for the Client
-The website became a high-performing acquisition tool that sustainably drives qualified leads.
-
-- High-Quality Lead Generation: Converts visitors through interactive features and clear value propositions.
-- Accelerated Trust: Highlights contingency model (“Only Pay When We Win”) and success metrics.
-- Sustainable Organic Growth: SEO-driven structure ensures long-term cost-efficient traffic growth.
-`,
-    clientPrompt: `The client, a specialized law firm focusing on Diminished Value and Property Damage claims, required a completely new, high-performance website to serve as their primary lead generation engine; the project's core objectives were to establish immediate authority and trust with a premium, professional online presence, maximize conversions (ROI) by implementing a clear user journey centered around a proprietary, highly visible interactive tool (Diminished Value Calculator) for data capture, and ensure sustainable growth by building the site on a robust technical foundation that prioritized speed, mobile responsiveness, and foundational Technical SEO to drive long-term, cost-effective organic traffic.`,
+- Qualified Leads on Autopilot: Visitors self-qualify through the calculator before the first call.
+- Accelerated Trust: Published results and monthly reports answer "can they win my case?" before it is asked.
+- Compounding Organic Growth: Content and structured data keep bringing in cost-efficient traffic from Google and AI search.`,
+    clientPrompt: `The client, a law firm specializing in diminished value and property damage claims in Georgia, needed a new high-performance website to become its main lead generation engine: establish immediate authority and trust, put a proprietary Diminished Value Calculator at the center of the user journey, route every inquiry into their intake workflow, and build on a technical SEO foundation that drives long-term organic growth.`,
   },
   {
     id: 5,
     title: 'Tmata3 E-Commerce Store',
-    shortDescription: `The Tmata3 project involved the development of a high-conversion e-commerce storefront optimized for the YouCan platform to drive local retail sales. My work focused on Design by creating a clean, product-centric layout that emphasizes visual appeal and ease of navigation; Development by customizing the platform theme for ultra-fast loading speeds and a frictionless mobile checkout experience; and Value by implementing a sales-optimized funnel that prioritizes high-intent actions and local payment preferences to maximize the return on investment.`,
-    image: tmata3Thumb, // PLACEHOLDER: Replace with your thumbnail import
-    websiteUrl: 'https://tmata3.youcan.store/',
-    screenshot: tmata3ScreenShot, // PLACEHOLDER: Replace with your full-page screenshot import
+    shortDescription: `A custom bilingual (Arabic RTL and French) online store for the Tunisian market, rebuilt from a hosted theme into a fast Next.js storefront. It features category browsing, best-seller carousels with sale pricing, a cash-on-delivery checkout, order tracking, a WhatsApp support button, a mobile app-style bottom navigation and a private admin with analytics, plus structured data and llms.txt for Google and AI search visibility.`,
+    image: tmata3Thumb,
+    websiteUrl: 'https://tmata3.net/',
+    screenshot: tmata3ScreenShot,
     techStack: [
-      {
-        name: 'YouCan.shop',
-        src: 'https://static-portal.youcan.shop/images/brand_images/Logo-YouCan-4.png', // E-commerce Platform Icon
-      },
-      {
-        name: 'Payment Integration',
-        src: 'https://cdn-icons-png.flaticon.com/128/1019/1019607.png', // COD/Payment Icon
-      },
-      {
-        name: 'Facebook Pixel',
-        src: 'https://cdn-icons-png.flaticon.com/128/5968/5968764.png', // Marketing/Analytics Icon
-      },
-      {
-        name: 'Mobile Optimization',
-        src: 'https://cdn-icons-png.flaticon.com/128/2586/2586176.png',
-      },
-      {
-        name: 'Google Analytics',
-        src: 'https://cdn-icons-png.flaticon.com/128/732/732204.png',
-      },
+      { name: 'Next.js', src: si('nextdotjs') },
+      { name: 'TypeScript', src: si('typescript') },
+      { name: 'Tailwind CSS', src: si('tailwindcss') },
+      { name: 'MongoDB', src: si('mongodb') },
+      { name: 'Docker', src: si('docker') },
+      { name: 'Nginx', src: si('nginx') },
     ],
-    fullDescription: `The Tmata3 e-commerce store was built to provide a seamless shopping experience, specifically tailored for a fast-paced retail environment where mobile performance and checkout simplicity are paramount.
+    fullDescription: `Tmata3 is a full custom e-commerce platform built for a fast-moving retail business in Tunisia, where most shoppers browse on their phones and pay cash on delivery.
 
 ## Content Overview and Page Structure
-The store is organized to reduce the distance between product discovery and successful purchase.
+- Bilingual Storefront: Arabic (right-to-left) and French versions with a one-tap language switcher and localized product content.
+- Shop by Category: Eight category hubs (fashion, home and kitchen, health and beauty, family and kids, tech, car and travel, sport, garden) plus deals and bundles.
+- Best Sellers & Promotions: Auto-scrolling best-seller carousel, sale badges and before/after prices in TND, and seasonal promo banners.
+- Checkout & After-Sale: Cash-on-delivery checkout, nationwide delivery, easy returns, order tracking and clear legal pages (terms, privacy, delivery, cookies).
 
-- Homepage: Features dynamic product sliders, featured collections, and high-impact promotional banners to immediately engage visitors.
-- Product Catalog: A categorized browsing system that allows users to filter and find specific items quickly without unnecessary page reloads.
-- Optimized Product Pages: Each page includes high-resolution imagery, clear pricing, and persuasive product descriptions designed to drive immediate add-to-cart actions.
-- One-Page Checkout: A simplified, single-step checkout process designed to reduce cart abandonment, especially for Cash on Delivery (COD) customers.
+## Design & User Experience (UI/UX)
+- Mobile-First, App-Like Navigation: A bottom tab bar (home, categories, offers, account) and large touch targets make shopping feel like a native app.
+- Warm, Trustworthy Visual Identity: Soft cream backgrounds, green and orange accents and lifestyle hero imagery tailored to the local audience.
+- Trust Signals: Delivery, cash-on-delivery and returns promises repeated in the top bar, homepage and footer, with WhatsApp support one tap away.
 
-## ✨ Design & User Experience (UI/UX)
-The design strategy was driven by a mobile-first philosophy, ensuring that the majority of users shopping on smartphones have a flawless experience.
+## Development & Technical Execution
+- Next.js Storefront: App Router, server rendering and incremental regeneration for fast, crawlable product and category pages.
+- Private Admin: A hidden admin for products, categories, CSV import/export, orders with timelines and a first-party analytics dashboard.
+- SEO & GEO: Hreflang, JSON-LD (product, breadcrumb, organization), XML sitemap, shopping feeds and a dynamic llms.txt so AI assistants can read the catalog.
+- Self-Hosted Deployment: Dockerized app behind Nginx with SSL on a VPS.
 
-- Conversion-Centered UI: Strategic use of high-contrast call-to-action buttons and a simplified navigation menu to guide the user toward the purchase funnel.
-- Visual Hierarchy: Product photography is prioritized as the primary content, supported by clean typography and generous white space to prevent cognitive overload.
-- Trust Signals: Integration of clear shipping policies, satisfaction guarantees, and easy-to-access support channels to build buyer confidence.
-
-## 💻 Development & Technical Execution
-Technical development focused on platform customization and performance optimization for a smooth, high-speed shopping experience.
-
-- Platform Customization: Tailored the YouCan engine to align with the brand identity, ensuring a unique look and feel while maintaining the core efficiency of the platform.
-- Speed Optimization: Minimized heavy scripts and optimized image delivery to ensure near-instant load times, which is critical for retaining mobile shoppers.
-- Tracking & Analytics: Full integration of marketing pixels and event tracking to allow the client to monitor conversion rates and optimize their advertising spend accurately.
-
-## 💰 Strategic Value for the Client
-The project delivered a robust digital storefront that serves as the client’s primary revenue generator in the local market.
-
-- Lower Acquisition Costs: By optimizing for speed and mobile UX, the store achieves higher conversion rates from social media traffic, lowering the overall cost per acquisition.
-- Streamlined Operations: The integration of an efficient order management system allows the client to handle high volumes of daily orders with minimal manual intervention.
-- Local Market Advantage: By focusing on local preferences like mobile-first design and COD support, the store effectively out-performs competitors who use generic, non-optimized templates.`,
-    clientPrompt: `The client required a professional, high-performance e-commerce store built on the YouCan platform to sell retail products locally; the main requirements were to create a mobile-optimized shopping experience with extremely fast load times, implement a simplified one-page checkout process to boost sales, and integrate advanced tracking for marketing and conversion optimization.`,
+## Strategic Value for the Client
+- Ownership: No platform fees or theme limits; the store, data and customer relationships belong to the client.
+- Higher Conversion on Mobile: Speed, local payment habits and app-style navigation reduce drop-off from social media traffic.
+- Room to Grow: Feeds, analytics and automation hooks are ready for ads, marketplaces and new markets.`,
+    clientPrompt: `The client wanted to move beyond a hosted store theme to a fast, fully owned online store for the Tunisian market: Arabic and French support, a frictionless cash-on-delivery checkout, mobile-first navigation, simple product and order management, and strong visibility on Google and social channels.`,
   },
   {
-    id: 2, // Assuming this is the second project
-    title: 'Ambrato Leathers E-Commerce Store',
-    shortDescription: `The Ambrato Leathers project delivered a fully functional, premium digital storefront built on the Wix platform. My work focused on **Design** by creating a luxurious, product-centric aesthetic with clear visual hierarchy to boost conversions; **Development** by configuring robust e-commerce features including product catalogs, secure checkout, and targeted lead capture forms; and **Value** by maximizing online sales and building brand credibility through prominent customer testimonials and streamlined B2B service offerings.`,
-    image: ambratoThumb, // PLACEHOLDER: Replace with your thumbnail import
-    websiteUrl: 'https://digitalrahulp.wixsite.com/ambratoleathers',
-    screenshot: ambratoScreenShot, // PLACEHOLDER: Replace with your full-page screenshot import
+    id: 4,
+    title: 'Joya Energy Solar Solutions Landing Page',
+    shortDescription: `A conversion-focused website for a Tunisian energy services company that finances solar installations: "Joya invests, you save." It explains the zero-upfront, pay-on-results model with an interactive savings simulator (bill, climate zone, system size, ROI), a four-step process, sector pages for industry, education and health, and hospitality, partner onboarding and previews of the Joya OS client dashboard.`,
+    image: joyaThumb,
+    websiteUrl: 'https://joya-energy.com/',
+    screenshot: joyaScreenShot,
     techStack: [
-      {
-        name: 'Wix',
-        src: 'https://cdn-icons-png.flaticon.com/128/5968/5968753.png', // General Wix Icon
-      },
-
-      {
-        name: 'Google Analytics',
-        src: 'https://cdn-icons-png.flaticon.com/128/732/732204.png',
-      },
-      {
-        name: 'Mailchimp',
-        src: 'https://cdn-icons-png.flaticon.com/128/5968/5968899.png', // Used for Lead Capture Form
-      },
+      { name: 'Angular', src: si('angular') },
+      { name: 'TypeScript', src: si('typescript') },
+      { name: 'Node.js', src: si('nodedotjs') },
+      { name: 'Express', src: si('express') },
+      { name: 'MongoDB', src: si('mongodb') },
+      { name: 'Docker', src: si('docker') },
+      { name: 'Railway', src: si('railway') },
     ],
-    fullDescription: `The Ambrato Leathers website was developed as a premium e-commerce destination, transforming the client's genuine leather products into a digital showcase designed to drive direct online sales and expand their market presence, including B2B opportunities.
+    fullDescription: `The Joya Energy website sells a simple idea to businesses: Joya pays for and installs the solar panels, and the client pays only from the savings it measures. The site's job is to make that model instantly credible and to turn interest into qualified projects.
 
 ## Content Overview and Page Structure
-The content was structured to serve both B2C shoppers and B2B clients while emphasizing product quality and brand story.
+- Hero: "Joya investit. Vous economisez." with a 0 DT upfront promise and direct entry points to the savings calculator and an advisor.
+- Interactive Savings Simulator: Users enter their monthly bill and climate zone to get estimated yearly savings, peak power, investment, maintenance cost and payback period in real time.
+- Four-Step Process: Analysis, validation within 48 hours, turnkey installation and pay-on-results billing.
+- Joya OS Previews: Dashboard views showing active clients, savings generated, solar production and projects, for both clients and partners.
+- Sector Pages: Industry and agri-food, education and health, hospitality and retail, each with tailored benefits and a potential estimate.
+- Impact & Partners: Yearly savings and CO2 avoided for a typical installation, energy incentives and a partner program to submit clients.
 
-- **Homepage:** Features striking lifestyle photography, product category showcases (Laptop Bags, Sling Bags, Wallets), customer testimonials, and a prominent 15% off sign-up offer.
-- **Shop:** A complete e-commerce catalog featuring product filtering, detailed item pages with sale pricing, and quick-view functionality.
-- **About:** Details the brand's commitment to genuine leather and quality craftsmanship to build trust.
-- **Corporate Gifting / Private Label:** Dedicated B2B sections to capture high-volume orders, clearly communicating the client's manufacturing and custom service capabilities.
-- **Contact:** Standard contact information and links to their active social media presence.
+## Design & User Experience (UI/UX)
+- Confident, Premium Look: Deep blue hero with warm orange accents, glassy navigation and large data-driven visuals.
+- Product-Led Storytelling: Real dashboard previews show the service rather than describing it.
+- Fully Responsive Tools: Simulators and dashboards adapt cleanly to mobile.
 
-## ✨ Design & User Experience (UI/UX)
-The design focused on merging luxury and accessibility to appeal to a sophisticated yet budget-conscious market.
+## Development & Technical Execution
+- Custom Simulation Engine: Front-end calculations for savings, sizing, cost and ROI without page reloads.
+- Full-Stack Architecture: Angular frontend with a Node.js / Express API and MongoDB, containerized and deployed on Railway.
+- Lead Capture: Simulation data flows into contact and appointment requests so the sales team receives pre-qualified prospects.
 
-- **Product-Centric Visuals:** Utilization of high-resolution, professional product and lifestyle photography to convey the quality of the genuine leather goods.
-- **Clear Sales Funnel:** The design prominently features large, appealing calls-to-action ("Shop Now," "Get The Offer") and a clean navigation bar to minimize friction in the shopping process.
-- **Trust Elements:** Strategic placement of verified customer testimonials (linked from external platforms like Amazon) and clear product badging ("Best Seller," "New Arrival") to immediately validate quality and build buyer confidence.
-
-## 💻 Development & Technical Execution
-Leveraging the Wix platform, the focus was on delivering a robust, fully functional e-commerce system optimized for transactions and lead generation.
-
-- **E-commerce Configuration:** Setup and configuration of the full Wix Stores backend, including product inventory, secure shopping cart, and payment gateway integration.
-- **Lead Capture System:** Implemented and styled the "15% off first order" signup form, linking it to the client's email marketing and WhatsApp for immediate lead capture and personalized communication.
-- **Core Platform Setup:** Handled the domain integration, initial SEO settings, mobile responsiveness across all product pages, and social media integration (Facebook, Instagram, LinkedIn).
-
-## 💰 Strategic Value for the Client
-The project delivered a stable, scalable platform focused on increasing retail sales and opening new B2B revenue streams.
-
-- **Direct Sales & Margin Improvement:** Transitioned the client from relying solely on third-party marketplaces (implied) to owning a direct-to-consumer channel, improving profit margins.
-- **High-Volume Lead Generation:** The incentivized sign-up form (15% off) successfully captures valuable customer data for retargeting and future sales campaigns.
-- **Market Expansion:** The dedicated 'Corporate Gifting' and 'Private Label' pages formalized and marketed B2B services, immediately providing a channel for high-value, large-scale manufacturing opportunities.`,
-    clientPrompt: `The client, a genuine leather goods company, required a branded e-commerce platform to directly sell their premium products (laptop bags, sling bags, and wallets) online; the primary goals were to establish a high-end, trustworthy digital storefront that could showcase product quality through strong imagery, integrate effective sales and lead generation mechanisms (like the 15% off sign-up), and provide a clear, hassle-free path to purchase for B2C and B2B clients (Corporate Gifting).`,
+## Strategic Value for the Client
+- Higher-Quality Leads: Prospects arrive knowing their potential savings and payback.
+- Shorter Sales Cycle: The site handles education and objection handling before the first meeting.
+- Two Acquisition Channels: Direct clients and partners who submit their own customers.`,
+    clientPrompt: `The client, an energy services company offering third-party-financed solar installations, needed a website that explains its zero-investment, pay-on-results model, lets businesses simulate their savings and payback instantly, presents its Joya OS monitoring platform, speaks to each target sector, and captures qualified leads and partner applications.`,
   },
   {
-    id: 3, // Assuming this is the third project
-    title: 'Couscous Grillade Restaurant Landing Page Demo',
-    shortDescription: `This project delivered a high-impact, single-page landing page demo for "Couscous Grillade," utilizing WordPress as a user-friendly CMS for easy client management. My work focused on Design by creating a warm, authentic, and visually appealing presentation centered on high-quality food photography; Development by ensuring a fast-loading, fully responsive demo that clearly showcased essential menu items and contact details; and Value by establishing a strong, local digital identity designed to primarily drive foot traffic and reservations for the restaurant.`,
-    image: couscousGrilladeThumb, // PLACEHOLDER: Replace with your thumbnail import
-    websiteUrl: 'https://couscousgrillade.wordpress.com/',
-    screenshot: couscousGrilladeScreenShot, // PLACEHOLDER: Replace with your full-page screenshot import
+    id: 6,
+    title: 'Phronexus - Private AI Infrastructure Platform',
+    shortDescription: `The marketing site for Phronexus, a private AI infrastructure platform that lets companies run AI models on their own servers, connect their existing tools through an OpenAI-compatible API and monitor every request. The landing page combines bold animated storytelling, a live data-leak counter, an interactive Nexus dashboard preview, a rent-vs-own cost comparison and a free deployment-plan funnel, in multiple languages and currencies.`,
+    image: phronexusThumb,
+    websiteUrl: 'https://phronexus-ai.com/',
+    screenshot: phronexusScreenShot,
     techStack: [
-      {
-        name: 'WordPress',
-        src: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-plain.svg',
-      },
-      {
-        name: 'Elementor/Builder',
-        src: 'https://cdn-icons-png.flaticon.com/128/5968/5968699.png', // Elementor/Page Builder Icon
-      },
+      { name: 'Next.js', src: si('nextdotjs') },
+      { name: 'React', src: si('react') },
+      { name: 'TypeScript', src: si('typescript') },
+      { name: 'Tailwind CSS', src: si('tailwindcss') },
+      { name: 'Docker', src: si('docker') },
+      { name: 'Vercel', src: si('vercel') },
     ],
-    fullDescription: `The "Couscous Grillade" project was developed as a visually rich, one-page demo landing page using WordPress. The primary goal was to create a digital showcase that evokes the warmth and authenticity of the restaurant's cuisine and effectively converts online interest into in-person visits.
+    fullDescription: `Phronexus sells private AI infrastructure to regulated and privacy-sensitive businesses (legal, medical, accounting, finance and more). The website has to explain a technical product to non-technical decision makers and convert them into demo users and deployment-plan requests.
 
 ## Content Overview and Page Structure
-The content was organized on a single-page scrolling experience, prioritizing the most critical information for a restaurant customer.
+- Hero: "Own the intelligence your business runs on." with an animated diagram of the local stack and free-demo and deployment-plan calls to action.
+- The Problem, Made Tangible: A live counter of company information sent to third-party AI servers while the visitor reads.
+- Free Deployment Plan: A short questionnaire that returns a written hardware, model and 3-year cost plan.
+- What Changes: Data that stays inside, a rent-vs-own cost curve with break-even, and per-user activity logs.
+- Nexus Dashboard Preview: An interactive replica of the admin console (nodes, models, usage, users).
+- Platform & Tools: OpenAI-compatible API, multi-device access, roles and audit trail, plus private chat, document Q&A, deep research, voice and image generation.
+- Licence, Updates & Support: Signed updates, support commitments, pricing and security pages.
 
-- Hero Section: High-impact food imagery paired with a clear, immediate call-to-action (e.g., "Book Your Table").
-- Our Story/About: A concise section establishing the restaurant's commitment to authentic North African cuisine (Couscous & Grillades) and high quality.
-- Menu Showcase: Highlights the signature dishes with appealing photography and brief, descriptive text, avoiding clutter while driving appetite.
-- Location & Contact: A clear section featuring hours of operation, address, phone number, and an embedded map for easy navigation and reservations/inquiries.
+## Design & User Experience (UI/UX)
+- Dark, Technical Premium Aesthetic: Navy background, gold accents and monospace labels that feel like infrastructure, not a chatbot.
+- Scroll-Driven Storytelling: Animated sections reveal the product step by step.
+- Privacy-First Consent: Analytics stay off until the visitor chooses, with a clear necessary-only option.
 
-## ✨ Design & User Experience (UI/UX)
-The design strategy focused on warmth, authenticity, and clear calls-to-action to encourage a visit.
+## Development & Technical Execution
+- Next.js & Tailwind: Component-driven, statically optimized pages deployed on Vercel.
+- Internationalization: Language and currency switching across the site.
+- SEO: Metadata, structured content and fast loading for organic and AI-search discovery.
 
-- Warm Aesthetic: Utilized a welcoming color palette (reds, oranges, browns, and natural textures) to complement the cuisine and convey a sense of comfort and authenticity.
-- Visual Hierarchy: Large, appetizing food photography dominates the page, serving as the main driver of user engagement and desire to visit.
-- Single-Page Simplicity: The UI/UX is deliberately simple, ensuring that users on mobile devices can quickly scroll to find the menu, location, and contact details without needing to navigate complex menus.
+## Strategic Value
+- Clear Positioning: Separates the product from generic AI chat tools.
+- Low-Friction Funnel: Free demo plus free written plan, no sales call required.
+- Trust by Design: Security, data-handling and pricing pages answer procurement questions up front.`,
+    clientPrompt: `Phronexus needed a premium, credible website for a private AI infrastructure product aimed at privacy-sensitive businesses: explain self-hosted AI in plain language, show the real admin dashboard, quantify the cost and data-risk of cloud AI, and convert visitors into free demo users and deployment-plan requests in several languages.`,
+  },
+  {
+    id: 7,
+    title: 'Penny - AI Money Tracker App',
+    shortDescription: `Penny is a web app for tracking personal and shared finances with an AI companion. Users log income and expenses in seconds, see their net result and "safe to spend" amount at a glance, manage salary, subscriptions and loans, set goals, view reports, and keep separate personal, household or shared spaces, in English, French or Arabic with multiple currencies.`,
+    image: pennyThumb,
+    websiteUrl: 'https://penny.phronexus-ai.com/app/home',
+    screenshot: pennyScreenShot,
+    techStack: [
+      { name: 'Next.js', src: si('nextdotjs') },
+      { name: 'TypeScript', src: si('typescript') },
+      { name: 'Tailwind CSS', src: si('tailwindcss') },
+      { name: 'Hono', src: si('hono') },
+      { name: 'PostgreSQL', src: si('postgresql') },
+      { name: 'Docker', src: si('docker') },
+      { name: 'Nginx', src: si('nginx') },
+    ],
+    fullDescription: `Penny is a calm, modern money tracker: one ledger for every part of life, with an AI assistant that helps users understand where their money goes.
 
-## 💻 Development & Technical Execution
-Built on the WordPress CMS, the development focused on delivering a fast, responsive demo that is easy for the client to manage and update.
+## Product Overview
+- Home Dashboard: Net result, income, expenses and a "safe to spend" figure for the selected period, plus a monthly summary.
+- Fast Logging: Add an entry in seconds with a category grid and custom labels.
+- Salary, Subscriptions & Loans: Recurring income and bills stay visible so month-end never surprises.
+- Spaces: Separate personal, household and shared ledgers, with private invite links and clear roles.
+- Goals & Reports: Savings goals, spending breakdowns by category and filtered activity history.
+- Ask Penny: An AI companion that reviews spending and offers coaching in plain language.
+- Smart Reminders: Daily logging nudges, weekly wrap-ups, month-end and salary alerts.
+- Languages & Currencies: English, French and Arabic, with USD, EUR, GBP, JPY, INR and TND support.
 
-- WordPress Setup: Rapid deployment and customization within a WordPress environment using a page builder to ensure the demo could be easily handed over and managed by a non-developer client.
-- Full Responsiveness: Ensured the design remained visually appealing and functional on all screen sizes (desktop, tablet, mobile), which is critical for local customers using phones to find directions.
-- Essential Integrations: Seamlessly integrated a contact/reservation form and a Google Maps module to provide necessary utility without adding complexity.
+## Design & User Experience (UI/UX)
+- Clean, Reassuring Interface: White space, soft green accents and clear typography keep finances stress-free.
+- Try Before Signing Up: A local demo mode lets visitors explore the app before creating an account.
+- Responsive Layout: Sidebar navigation on desktop and a mobile-friendly layout for on-the-go logging.
 
-## 💰 Strategic Value for the Client
-The project delivered a fundamental digital identity focused entirely on converting local online traffic into revenue-generating foot traffic.
+## Development & Technical Execution
+- Modern Full-Stack Monorepo: Next.js web app, Hono API, PostgreSQL with a typed ORM, and a shared domain package for money arithmetic, reports and permissions.
+- Background Workers: Jobs for AI reports and exports.
+- Self-Hosted Deployment: Docker services behind Nginx with SSL.
 
-- Local SEO Readiness: Provided a clean structure for Name, Address, and Phone (NAP) information, which is the cornerstone of effective local SEO, helping the restaurant appear in "near me" searches.
-- Low Barrier to Entry: Delivering a simple landing page kept initial development costs low while immediately providing a professional digital presence.
-- Reservation Funnel: The page's entire design flow culminates in the contact section, maximizing the chance of converting interested visitors into confirmed reservations.`,
-    clientPrompt: `The client required a visually appealing, one-page WordPress landing page demo for "Couscous Grillade" to showcase the restaurant's authentic North African cuisine; the main requirements were to use high-quality imagery to immediately convey the food's authenticity, clearly present the signature menu items (couscous and grillades), and provide prominent, easy-to-access contact information and a location map to effectively drive in-person reservations and local foot traffic.`,
+## Value
+- Shows end-to-end product delivery: landing page, authentication, data model, AI features and production hosting in one app.`,
+    clientPrompt: `Build a privacy-respecting AI money tracker that works for individuals, households and shared groups: instant expense logging, a clear "safe to spend" view, recurring income and subscriptions, goals and reports, an AI assistant for coaching, multiple languages and currencies, and a public landing page to acquire users.`,
   },
 ];
 
@@ -435,8 +338,8 @@ export default function ProjectsSection() {
                 <Group mt="sm">
                   {project.techStack?.map((tech: { name: string; src: string }) => (
                     <Tooltip label={tech.name} key={tech.name} withArrow position="top">
-                      <ActionIcon variant="transparent" size={36}>
-                        <Image src={tech.src} alt={tech.name} width={24} />
+                      <ActionIcon variant="white" radius="xl" size={36} style={techIconStyle}>
+                        <Image src={tech.src} alt={tech.name} w={20} h={20} fit="contain" />
                       </ActionIcon>
                     </Tooltip>
                   ))}
@@ -497,8 +400,8 @@ export default function ProjectsSection() {
               <Group mt="xs">
                 {selectedProject.techStack?.map((tech: { name: string; src: string }) => (
                   <Tooltip label={tech.name} key={tech.name} withArrow position="top">
-                    <ActionIcon size={36} variant="transparent">
-                      <Image src={tech.src} alt={tech.name} width={24} />
+                    <ActionIcon size={36} variant="white" radius="xl" style={techIconStyle}>
+                      <Image src={tech.src} alt={tech.name} w={20} h={20} fit="contain" />
                     </ActionIcon>
                   </Tooltip>
                 ))}
