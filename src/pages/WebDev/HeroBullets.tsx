@@ -2,6 +2,7 @@ import { motion } from 'framer-motion';
 import { Button, Container, Group, Image, List, Text, ThemeIcon, Title } from '@mantine/core';
 
 import { IconCheck } from '@tabler/icons-react';
+import { Link } from 'react-router-dom';
 import WebDevHero from './img/WebDevHero.webp';
 import classes from './HeroBullets.module.css';
 import { useLanguage } from '@/i18n/language';
@@ -99,7 +100,15 @@ export function HeroBullets() {
           </List>
 
           <Group mt={30} gap="md">
-            <Button radius="xl" size="md" className={classes.control} color="cyan" variant="filled">
+            <Button
+              component={Link}
+              to="/Contact"
+              radius="xl"
+              size="md"
+              className={classes.control}
+              color="cyan"
+              variant="filled"
+            >
               {t.cta}
             </Button>
             <Button 
