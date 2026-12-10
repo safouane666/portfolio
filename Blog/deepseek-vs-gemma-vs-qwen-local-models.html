@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/portfolio/favicon.png" />
+    <link rel="apple-touch-icon" href="/portfolio/favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DeepSeek vs Gemma vs Qwen: Which Local Model Family Actually Makes Sense? | Safouane Regaieg</title>
+    <meta name="description" content="Hands-on comparison of DeepSeek, Gemma, and Qwen running locally—not benchmarks, but real daily work. Which family fits depth, lightness, or balanced everyday use?" />
+    <meta name="author" content="Safouane Regaieg" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta name="theme-color" content="#0b1220" />
+    <link rel="canonical" href="https://safouane666.github.io/portfolio/Blog/deepseek-vs-gemma-vs-qwen-local-models" />
+    <link rel="alternate" type="text/plain" title="LLM summary" href="https://safouane666.github.io/portfolio/llms.txt" />
+    <link rel="me" href="https://www.linkedin.com/in/regaieg-safouane-223112252/" />
+    <link rel="me" href="https://github.com/safouane666" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Safouane Regaieg" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:title" content="DeepSeek vs Gemma vs Qwen: Which Local Model Family Actually Makes Sense? | Safouane Regaieg" />
+    <meta property="og:description" content="Hands-on comparison of DeepSeek, Gemma, and Qwen running locally—not benchmarks, but real daily work. Which family fits depth, lightness, or balanced everyday use?" />
+    <meta property="og:url" content="https://safouane666.github.io/portfolio/Blog/deepseek-vs-gemma-vs-qwen-local-models" />
+    <meta property="og:image" content="https://safouane666.github.io/portfolio/blog-images/local-ai-open-webui-demo.png" />
+    <meta property="og:image:secure_url" content="https://safouane666.github.io/portfolio/blog-images/local-ai-open-webui-demo.png" />
+    <meta property="og:image:alt" content="DeepSeek vs Gemma vs Qwen: Which Local Model Family Actually Makes Sense?" />
+    <meta property="profile:first_name" content="Safouane" />
+    <meta property="profile:last_name" content="Regaieg" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="DeepSeek vs Gemma vs Qwen: Which Local Model Family Actually Makes Sense? | Safouane Regaieg" />
+    <meta name="twitter:description" content="Hands-on comparison of DeepSeek, Gemma, and Qwen running locally—not benchmarks, but real daily work. Which family fits depth, lightness, or balanced everyday use?" />
+    <meta name="twitter:image" content="https://safouane666.github.io/portfolio/blog-images/local-ai-open-webui-demo.png" />
+    <meta name="twitter:image:alt" content="DeepSeek vs Gemma vs Qwen: Which Local Model Family Actually Makes Sense?" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://safouane666.github.io/portfolio/#person",
+            "name": "Safouane Regaieg",
+            "alternateName": "Safouane RG",
+            "url": "https://safouane666.github.io/portfolio/",
+            "image": "https://safouane666.github.io/portfolio/og-card.jpg",
+            "jobTitle": "Electrical Engineer, Web Developer and Founder of Phronexus",
+            "description": "Electrical and electronics engineer from Monastir, Tunisia building business websites, embedded and robotics systems, and private on-premise AI infrastructure.",
+            "email": "mailto:safouaneregaieg8@gmail.com",
+            "address": { "@type": "PostalAddress", "addressLocality": "Monastir", "addressCountry": "TN" },
+            "alumniOf": { "@type": "CollegeOrUniversity", "name": "National Engineering School of Monastir" },
+            "founder": { "@type": "Organization", "name": "Phronexus", "url": "https://phronexus-ai.com/" },
+            "knowsAbout": ["Web development", "React", "Next.js", "TypeScript", "WordPress", "Technical SEO", "Generative Engine Optimization", "Embedded systems", "STM32", "FreeRTOS", "FPGA", "VHDL", "ROS2", "Robotics", "PLC automation", "Siemens TIA Portal", "On-premise AI", "vLLM", "Local LLMs"],
+            "knowsLanguage": ["ar", "fr", "en"],
+            "sameAs": [
+              "https://www.linkedin.com/in/regaieg-safouane-223112252/",
+              "https://github.com/safouane666",
+              "https://instagram.com/regaiegsafouane",
+              "https://phronexus-ai.com/"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://safouane666.github.io/portfolio/#website",
+            "url": "https://safouane666.github.io/portfolio/",
+            "name": "Safouane Regaieg",
+            "alternateName": "Safouane RG Portfolio",
+            "inLanguage": ["en", "fr", "es"],
+            "publisher": { "@id": "https://safouane666.github.io/portfolio/#person" }
+          },
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://safouane666.github.io/portfolio/#service",
+            "name": "Safouane Regaieg: Web Development, Engineering & Private AI",
+            "url": "https://safouane666.github.io/portfolio/",
+            "image": "https://safouane666.github.io/portfolio/og-card.jpg",
+            "provider": { "@id": "https://safouane666.github.io/portfolio/#person" },
+            "founder": { "@id": "https://safouane666.github.io/portfolio/#person" },
+            "areaServed": "Worldwide",
+            "address": { "@type": "PostalAddress", "addressLocality": "Monastir", "addressCountry": "TN" },
+            "telephone": "+21650508213",
+            "email": "safouaneregaieg8@gmail.com",
+            "sameAs": ["https://www.linkedin.com/in/regaieg-safouane-223112252/", "https://github.com/safouane666"],
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "Services",
+              "itemListElement": [
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Business website development", "url": "https://safouane666.github.io/portfolio/WebDev" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "SEO, local SEO and GEO (AI search optimization)", "url": "https://safouane666.github.io/portfolio/WebDev" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Embedded systems and robotics engineering", "url": "https://safouane666.github.io/portfolio/Engineering" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Private on-premise AI servers", "url": "https://safouane666.github.io/portfolio/LocalAI" } }
+              ]
+            }
+          }
+        ]
+      }
+    </script>
+    <script type="module" crossorigin src="/portfolio/assets/index-CuGWlT4p.js"></script>
+    <link rel="stylesheet" crossorigin href="/portfolio/assets/index-pgQDot_f.css">
+      <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"DeepSeek vs Gemma vs Qwen: Which Local Model Family Actually Makes Sense?","description":"Hands-on comparison of DeepSeek, Gemma, and Qwen running locally—not benchmarks, but real daily work. Which family fits depth, lightness, or balanced everyday use?","image":["https://safouane666.github.io/portfolio/blog-images/local-ai-open-webui-demo.png"],"datePublished":"2026-08-02","dateModified":"2026-08-02","author":{"@type":"Person","@id":"https://safouane666.github.io/portfolio/#person","name":"Safouane Regaieg","url":"https://safouane666.github.io/portfolio/"},"publisher":{"@id":"https://safouane666.github.io/portfolio/#person"},"mainEntityOfPage":"https://safouane666.github.io/portfolio/Blog/deepseek-vs-gemma-vs-qwen-local-models","keywords":"DeepSeek vs Gemma vs Qwen, local LLM comparison, best open source model for local use, DeepSeek local inference, Gemma local model, Qwen local deployment, on-premise LLM, local AI workflow, LocalAI, DeepSeek, Gemma, Qwen, LLM, OpenSource, ModelComparison, MachineLearning, Privacy, Ollama","articleSection":"Local AI"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://safouane666.github.io/portfolio/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://safouane666.github.io/portfolio/Blog"},{"@type":"ListItem","position":3,"name":"DeepSeek vs Gemma vs Qwen: Which Local Model Family Actually Makes Sense?","item":"https://safouane666.github.io/portfolio/Blog/deepseek-vs-gemma-vs-qwen-local-models"}]}</script>
+  </head>
+  <body>
+    <div id="root"><main data-prerender style="max-width:780px;margin:0 auto;padding:40px 20px;font-family:system-ui,sans-serif;line-height:1.65"><nav><a href="https://safouane666.github.io/portfolio/">Home</a> · <a href="https://safouane666.github.io/portfolio/Engineering">Engineering</a> · <a href="https://safouane666.github.io/portfolio/WebDev">Web Development</a> · <a href="https://safouane666.github.io/portfolio/LocalAI">Local AI</a> · <a href="https://safouane666.github.io/portfolio/Blog">Blog</a> · <a href="https://safouane666.github.io/portfolio/Contact">Contact</a></nav><article><h1>DeepSeek vs Gemma vs Qwen: Which Local Model Family Actually Makes Sense?</h1><p><em>By Safouane Regaieg · 2026-08-02 · Local AI</em></p><p>I tested DeepSeek, Gemma, and Qwen locally because I wanted a simple answer: which model family is actually worth using in real work? Not benchmarks. Not marketing slides. Just everyday tasks on my own machine.</p><p>What I found is that all three are useful—but not in the same way. The right choice depends less on hype and more on what you need the model to do tomorrow morning.</p><h2>Why this comparison matters</h2><p>When people talk about local AI, the conversation usually stops at “it runs on my GPU.” That matters, but it is not the full story. A local model is only valuable if it helps you finish work consistently.</p><p>For me, that means clear answers, stable output, good behavior on longer prompts, minimal nonsense, and enough quality that I actually open the same model again the next day. That is where the differences between families show up fast.</p><ul><li>Clear, actionable answers</li><li>Consistent tone and structure</li><li>Reliable behavior on longer prompts</li><li>Low friction—no constant re-prompting</li><li>Useful enough to stay in your daily workflow</li></ul><h2>DeepSeek: strongest when the task needs more thinking</h2><p>DeepSeek is the family I reach for first when the task is harder. It feels more capable when a prompt needs reasoning, structure, or a genuine attempt to solve a problem—not just a fast reply.</p><ul><li>Harder questions and multi-step reasoning</li><li>Writing that needs depth and structure</li><li>Tasks where the model must stay focused across context</li><li>Work where “good enough” is not good enough</li></ul><p>The tradeoff: it does not always feel like the simplest option. Sometimes it gives more than you asked for. Sometimes it feels heavier than the task requires. DeepSeek is strong—but not always the easiest to live with day to day.</p><figure><img src="https://cdn-thumbnails.huggingface.co/social-thumbnails/models/deepseek-ai/DeepSeek-R1.png" alt="DeepSeek R1 model card on Hugging Face" loading="lazy" style="max-width:100%"><figcaption>DeepSeek on Hugging Face—where most people pull it for local inference.</figcaption></figure><h2>Gemma: lighter, simpler, and easier for basic use</h2><p>Gemma feels more lightweight—and that is not a weakness. For small, quick tasks that do not need much depth, that simplicity is exactly the point.</p><ul><li>Short prompts and quick rewrites</li><li>Simple writing and formatting help</li><li>Light everyday assistance</li><li>Low resource overhead on modest hardware</li></ul><p>The limit appears when the task gets demanding. Gemma remains practical, but it is not the family I trust when I need sustained depth or complex follow-through.</p><figure><img src="https://cdn-thumbnails.huggingface.co/social-thumbnails/models/google/gemma-3-4b-it.png" alt="Google Gemma 3 model card on Hugging Face" loading="lazy" style="max-width:100%"><figcaption>Gemma is built for lightweight local runs—small footprint, straightforward use.</figcaption></figure><h2>Qwen: the most balanced option</h2><p>Qwen is the easiest to recommend for everyday use. It sits in a solid middle ground—not flashy, but dependable across many prompt types. That consistency matters when you want one local model that handles most of your week without becoming annoying.</p><ul><li>General-purpose writing and research</li><li>Strong enough for varied tasks without constant switching</li><li>Stable behavior over longer sessions</li><li>Less extreme than the others in either direction</li></ul><p>If I had to keep just one family for daily local use, Qwen would probably be the first one that stays installed.</p><figure><img src="https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen3-8B.png" alt="Qwen 3 model card on Hugging Face" loading="lazy" style="max-width:100%"><figcaption>Qwen sits in the middle—capable enough for varied work without constant switching.</figcaption></figure><h2>My simple takeaway</h2><p>After testing all three on real tasks, the conclusion is straightforward:</p><ul><li>DeepSeek — strongest when the task needs more thinking</li><li>Gemma — better when you want something lighter and simpler</li><li>Qwen — the best balanced option for everyday use</li></ul><p>There is no single winner. The better question is: what do you actually want the model to do? Need deeper answers? DeepSeek stands out. Want something light? Gemma works. Want the safest all-round local default? Qwen is hard to ignore.</p><h2>Final thought</h2><p>This is why I prefer testing model families locally instead of only reading about them. Once you run them on real tasks, the differences become obvious within a few sessions.</p><p>Some models look great on paper. Some are fine for quick demos. A few are actually useful enough to keep in your workflow—and that is the only benchmark that matters.</p><blockquote>Technical takeaway: pick your local model family by task shape, not brand hype—DeepSeek for depth, Gemma for lightness, Qwen for the daily default. (Safouane RG)</blockquote></article><p><a href="https://safouane666.github.io/portfolio/Blog">More articles</a></p><footer><p>Safouane Regaieg, Monastir, Tunisia. Email: <a href="mailto:safouaneregaieg8@gmail.com">safouaneregaieg8@gmail.com</a> · <a href="https://www.linkedin.com/in/regaieg-safouane-223112252/" rel="me noopener">LinkedIn</a> · <a href="https://github.com/safouane666" rel="me noopener">GitHub</a> · <a href="https://instagram.com/regaiegsafouane" rel="me noopener">Instagram</a> · <a href="https://phronexus-ai.com/" rel="me noopener">Phronexus</a> · <a href="https://wa.me/21650508213" rel="me noopener">WhatsApp</a></p></footer></main></div>
+  </body>
+</html>

@@ -1,0 +1,30 @@
+# Safouane Regaieg
+
+> Safouane Regaieg is an electrical engineer from Monastir, Tunisia who builds fast business websites, embedded and robotics systems, and private on-premise AI. Founder of Phronexus.
+
+Safouane Regaieg (Safouane RG) is an Electrical and Electronics Engineer who graduated from the National Engineering School of Monastir, Tunisia, in September 2025. He works across three areas: web development, embedded systems and robotics, and private on-premise AI.
+
+## Pages
+- [Safouane Regaieg: Electrical Engineer, Web Developer and Private AI Builder](https://safouane666.github.io/portfolio/): Safouane Regaieg is an electrical engineer from Monastir, Tunisia who builds fast business websites, embedded and robotics systems, and private on-premise AI. Founder of Phronexus.
+- [Web Development: modern, fast websites and web apps](https://safouane666.github.io/portfolio/WebDev): Custom business websites, online stores, booking sites and web apps built with React, Next.js and WordPress. Hosting, local SEO and GEO included. Freelance web developer.
+- [Embedded & Electrical Engineering, Robotics and Industrial Automation](https://safouane666.github.io/portfolio/Engineering): Embedded and electrical engineering by Safouane Regaieg: STM32 and FreeRTOS firmware, FPGA design in VHDL, ROS2 robotics, PLC automation and a robotic sorting cell with a digital twin.
+- [Local AI Sovereignty: private, on-premise AI infrastructure](https://safouane666.github.io/portfolio/LocalAI): Run AI on your own hardware: on-premise AI servers with vLLM, private open models, RAG over your documents and full lifecycle support. Your data never leaves your building.
+- [Blog: insights on local AI and engineering](https://safouane666.github.io/portfolio/Blog): Hands-on articles by Safouane Regaieg on running AI models locally, comparing open model families, on-premise AI for businesses and building with modern web tech.
+- [Contact Safouane Regaieg](https://safouane666.github.io/portfolio/Contact): Contact Safouane Regaieg about a website, an embedded or robotics project, or a private AI server. Email, WhatsApp or the contact form; replies personally.
+
+## Blog
+- [DeepSeek vs Gemma vs Qwen: Which Local Model Family Actually Makes Sense?](https://safouane666.github.io/portfolio/Blog/deepseek-vs-gemma-vs-qwen-local-models): Hands-on comparison of DeepSeek, Gemma, and Qwen running locally—not benchmarks, but real daily work. Which family fits depth, lightness, or balanced everyday use?
+- [Running Odysseus Locally on an RTX 5060 Ti](https://safouane666.github.io/portfolio/Blog/odysseus-on-an-rtx-5060-ti): I tested Odysseus on a 16GB RTX 5060 Ti and used it for days without cloud APIs. Deep Search, 128k context, and built-in tools made local AI feel complete.
+- [Why Your Business Data Should Stay Local: The Case for On-Premise AI](https://safouane666.github.io/portfolio/Blog/why-your-business-data-should-stay-local): Cloud AI APIs trade convenience for data sovereignty. Learn why on-premise LLMs and local NLP pipelines keep proprietary data inside your perimeter—with compliance and performance wins.
+
+## Contact
+- Email: safouaneregaieg8@gmail.com
+- WhatsApp: https://wa.me/21650508213
+- Contact form: https://safouane666.github.io/portfolio/Contact
+- LinkedIn: https://www.linkedin.com/in/regaieg-safouane-223112252/
+- GitHub: https://github.com/safouane666
+- Instagram: https://instagram.com/regaiegsafouane
+- Phronexus (his private AI company): https://phronexus-ai.com/
+
+## Optional
+- [Full text of the site](https://safouane666.github.io/portfolio/llms-full.txt)

@@ -1,0 +1,184 @@
+# Safouane Regaieg: full site text
+
+## Safouane Regaieg: Electrical Engineer, Web Developer and Private AI Builder
+URL: https://safouane666.github.io/portfolio/
+
+Safouane Regaieg (Safouane RG) is an Electrical and Electronics Engineer who graduated from the National Engineering School of Monastir, Tunisia, in September 2025. He works across three areas: web development, embedded systems and robotics, and private on-premise AI.
+
+Web development: he designs and builds business websites, online stores, booking sites and full-stack web apps with React, Next.js, TypeScript, Node.js and WordPress, including hosting, technical SEO, local SEO and GEO (AI search optimization). Client work includes Gastley Law, the Tmata3 e-commerce store, Joya Energy and Phronexus.
+
+Engineering and robotics: real-time firmware on STM32 and ESP32 with FreeRTOS, FPGA design in VHDL, ROS2 navigation and SLAM, and industrial automation with Siemens PLCs and HMIs. His graduation project was an automated robotic sorting cell with a KUKA robot, an S7-1200 PLC and a Blender digital twin.
+
+Private AI: he is the founder of Phronexus, private AI infrastructure that lets companies run AI models on their own servers so their data never leaves the building. He sizes and builds local AI servers with vLLM, open models and monitoring.
+
+Experience includes internships at Wire System Tunisia (production monitoring) and ACTIA Engineering Services (a smart Spirulina cultivation machine on STM32H7 with FreeRTOS and TouchGFX).
+
+## Web Development: modern, fast websites and web apps
+URL: https://safouane666.github.io/portfolio/WebDev
+
+Safouane Regaieg builds websites for restaurants and cafes, salons and barbers, trades and home services, law firms and professionals, online stores, multilingual businesses (English, French, Spanish, Arabic) and SaaS products.
+
+Services: custom website development, e-commerce (Next.js, WordPress, YouCan; Stripe or cash on delivery), SEO and local SEO (schema markup, Google Business Profile), GEO to get cited by ChatGPT, Perplexity and Google AI Overviews, hosting and deployment, maintenance, API integration and automation, and performance and security.
+
+AI inside web apps: semantic search and RAG, assistants and agents, automated workflows, and a WhatsApp Business agent that answers customers 24/7 from the business data.
+
+Client projects: Gastley Law (lead-generation site with a diminished value calculator for a Georgia law firm), Tmata3 (bilingual Arabic and French Next.js store for Tunisia), Joya Energy (solar savings simulator), Phronexus (private AI platform site) and Penny (AI money tracker app).
+
+Stack: React, Next.js, TypeScript, Angular, Vite, Mantine, Tailwind CSS, Node.js, Express, FastAPI, PostgreSQL, MongoDB, Stripe, Docker, Nginx, Vercel, WordPress and Elementor.
+
+## Embedded & Electrical Engineering, Robotics and Industrial Automation
+URL: https://safouane666.github.io/portfolio/Engineering
+
+Safouane Regaieg is an embedded and electrical engineer focused on real-time firmware, digital hardware design, robotics simulation and industrial communication.
+
+Projects: an 8-bit microprocessor on FPGA (VHDL, Vivado, ZYBO), a wireless cardio-respiratory monitor (STM32, MAX30102, ZigBee, Qt), a Raspberry Pi access control system with face recognition and Telegram alerts, a Spirulina growing machine at ACTIA (STM32H7, FreeRTOS, TouchGFX, MQTT), and a production monitoring system at WS Tunisie.
+
+Graduation project at Xpert-Meca: an automated robotic sorting cell with a KUKA KR Agilus robot, Siemens S7-1200 PLC, TP1200 Unified HMI, Raspberry Pi color vision over PROFINET, and a full Blender digital twin synchronized with the PLC sequences.
+
+Robotics: a ROS2 navigation and mapping robot with graph-based SLAM, LIDAR and depth camera fusion, validated in Gazebo.
+
+## Local AI Sovereignty: private, on-premise AI infrastructure
+URL: https://safouane666.github.io/portfolio/LocalAI
+
+Cloud AI tools send your data outside your perimeter. Safouane Regaieg installs a complete AI ecosystem inside your facility: secure hardware, a local software layer (vLLM, open models, dashboard) and automation, with guaranteed on-premise data control.
+
+Hardware tiers: Essential (16 to 24 GB VRAM, 7B to 14B models, RAG for up to about 15 users), Performance (48 to 80 GB VRAM, 30B to 70B models, vision and document AI) and Scale (140+ GB VRAM, multi-GPU, dozens of concurrent users, fine-tuning).
+
+He has built these stacks end to end: parts selection, cooling, power, vLLM tuning and production monitoring. He is the founder of Phronexus (phronexus-ai.com), private AI infrastructure for regulated and privacy-sensitive businesses.
+
+## Blog: insights on local AI and engineering
+URL: https://safouane666.github.io/portfolio/Blog
+
+Practical write-ups from real builds: running local models on consumer GPUs, choosing between open model families, and why business data should stay on-premise.
+
+## Contact Safouane Regaieg
+URL: https://safouane666.github.io/portfolio/Contact
+
+Have a website, engineering or local AI project in mind? Send a message through the contact form, email safouaneregaieg8@gmail.com or message him on WhatsApp at +216 50 508 213. Based in Monastir, Tunisia, working with clients worldwide.
+
+## DeepSeek vs Gemma vs Qwen: Which Local Model Family Actually Makes Sense?
+URL: https://safouane666.github.io/portfolio/Blog/deepseek-vs-gemma-vs-qwen-local-models
+Published: 2026-08-02
+
+I tested DeepSeek, Gemma, and Qwen locally because I wanted a simple answer: which model family is actually worth using in real work? Not benchmarks. Not marketing slides. Just everyday tasks on my own machine.
+
+What I found is that all three are useful—but not in the same way. The right choice depends less on hype and more on what you need the model to do tomorrow morning.
+
+### Why this comparison matters
+
+When people talk about local AI, the conversation usually stops at “it runs on my GPU.” That matters, but it is not the full story. A local model is only valuable if it helps you finish work consistently.
+
+For me, that means clear answers, stable output, good behavior on longer prompts, minimal nonsense, and enough quality that I actually open the same model again the next day. That is where the differences between families show up fast.
+
+- Clear, actionable answers
+- Consistent tone and structure
+- Reliable behavior on longer prompts
+- Low friction—no constant re-prompting
+- Useful enough to stay in your daily workflow
+
+### DeepSeek: strongest when the task needs more thinking
+
+DeepSeek is the family I reach for first when the task is harder. It feels more capable when a prompt needs reasoning, structure, or a genuine attempt to solve a problem—not just a fast reply.
+
+- Harder questions and multi-step reasoning
+- Writing that needs depth and structure
+- Tasks where the model must stay focused across context
+- Work where “good enough” is not good enough
+
+The tradeoff: it does not always feel like the simplest option. Sometimes it gives more than you asked for. Sometimes it feels heavier than the task requires. DeepSeek is strong—but not always the easiest to live with day to day.
+
+[Image: DeepSeek R1 model card on Hugging Face. DeepSeek on Hugging Face—where most people pull it for local inference.]
+
+### Gemma: lighter, simpler, and easier for basic use
+
+Gemma feels more lightweight—and that is not a weakness. For small, quick tasks that do not need much depth, that simplicity is exactly the point.
+
+- Short prompts and quick rewrites
+- Simple writing and formatting help
+- Light everyday assistance
+- Low resource overhead on modest hardware
+
+The limit appears when the task gets demanding. Gemma remains practical, but it is not the family I trust when I need sustained depth or complex follow-through.
+
+[Image: Google Gemma 3 model card on Hugging Face. Gemma is built for lightweight local runs—small footprint, straightforward use.]
+
+### Qwen: the most balanced option
+
+Qwen is the easiest to recommend for everyday use. It sits in a solid middle ground—not flashy, but dependable across many prompt types. That consistency matters when you want one local model that handles most of your week without becoming annoying.
+
+- General-purpose writing and research
+- Strong enough for varied tasks without constant switching
+- Stable behavior over longer sessions
+- Less extreme than the others in either direction
+
+If I had to keep just one family for daily local use, Qwen would probably be the first one that stays installed.
+
+[Image: Qwen 3 model card on Hugging Face. Qwen sits in the middle—capable enough for varied work without constant switching.]
+
+### My simple takeaway
+
+After testing all three on real tasks, the conclusion is straightforward:
+
+- DeepSeek — strongest when the task needs more thinking
+- Gemma — better when you want something lighter and simpler
+- Qwen — the best balanced option for everyday use
+
+There is no single winner. The better question is: what do you actually want the model to do? Need deeper answers? DeepSeek stands out. Want something light? Gemma works. Want the safest all-round local default? Qwen is hard to ignore.
+
+### Final thought
+
+This is why I prefer testing model families locally instead of only reading about them. Once you run them on real tasks, the differences become obvious within a few sessions.
+
+Some models look great on paper. Some are fine for quick demos. A few are actually useful enough to keep in your workflow—and that is the only benchmark that matters.
+
+> Technical takeaway: pick your local model family by task shape, not brand hype—DeepSeek for depth, Gemma for lightness, Qwen for the daily default. (Safouane RG)
+
+## Running Odysseus Locally on an RTX 5060 Ti
+URL: https://safouane666.github.io/portfolio/Blog/odysseus-on-an-rtx-5060-ti
+Published: 2026-06-13
+
+Lately I've been testing local AI models on different hardware setups, and I stumbled upon Odysseus — an AI agent platform with a clean chat UI and a lot of features built in.
+
+I ran it on my RTX 5060 Ti (16GB) and honestly? It surprised me. For days straight, I didn't even open Claude or ChatGPT. The model just worked.
+
+[Image: Odysseus local AI interface shown on LinkedIn. The clean interface is one of the first things that stood out to me.]
+
+### What sold me
+
+- Deep Search — I can ask it to read an entire landing page and extract specific info, and it does it perfectly. The results are honestly on par with what I was getting from premium cloud models.
+- 128k context window — Long research tasks? Multi-step analysis? It handles them locally without losing track.
+- Built-in tools — Web search, file reading, code execution, browser automation. It's not just a chatbot, it's an actual agent.
+
+[Image: Second LinkedIn image used in the Odysseus local AI portfolio blog. I used this second image in the post to keep the portfolio version visual and practical.]
+
+### Why local won this round
+
+And the best part? There's no "you've exceeded your free tier" message. No rate limits. No "upgrade to Pro." Just run it and use it.
+
+I used to hit cloud APIs for heavy lifting. Now I just point it at my local instance and let it run. The quality is there, the privacy is better, and my wallet is happy.
+
+> Local-first AI is no longer a compromise — it can be the better product. (Safouane RG)
+
+## Why Your Business Data Should Stay Local: The Case for On-Premise AI
+URL: https://safouane666.github.io/portfolio/Blog/why-your-business-data-should-stay-local
+Published: 2026-06-01
+
+In the rush to adopt generative AI and automated data processing, the default path for most businesses has been simple: plug into a cloud API and start streaming tokens. It is fast, it is accessible, and it works.
+
+But as engineering teams and business stakeholders look at the long-term architecture, a critical question arises: Who actually owns the data lifecycle when it leaves your server?
+
+For companies managing proprietary codebases, sensitive B2B client data, or financial metrics, utilizing external cloud APIs introduces a structural vulnerability. You are essentially outsourcing your data sovereignty for the sake of convenience.
+
+[Image: Comparison of external API, encrypted cloud, and local secure AI environments connected to on-premise server infrastructure. External APIs vs. encrypted cloud vs. local secure AI—all grounded in physical server infrastructure you control.]
+
+### The Local Alternative: Security by Architecture
+
+Deploying open-source LLMs and NLP pipelines on local, dedicated infrastructure completely flips the script. Instead of sending your data out to the model, you bring the model to your data.
+
+- Regulatory alignment: In regions with strict data privacy frameworks, such as Tunisia’s INPDP guidelines, keeping data processing strictly local removes massive compliance hurdles regarding cross-border data exposure.
+- Hardened security perimeter: Data processing happens within your isolated network environment. No third-party data retention policies, no risk of vendor-side leaks.
+- Predictable performance: Local infrastructure bypasses public internet latency and external API throttling, offering deterministic processing times.
+
+Moving AI workloads on-premise is not a step backward—it is a conscious, architectural decision to maintain absolute control over your digital assets.
+
+> Technical takeaway: Treat local AI as infrastructure design, not a feature flag. Sovereignty, compliance, and latency are properties of where inference runs—not add-ons you bolt on later.
